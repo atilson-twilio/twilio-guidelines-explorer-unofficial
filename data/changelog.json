@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-12-07T19:49:44.844Z",
+  "previous": "2026-11-30T19:27:04.896Z",
+  "changes": [
+   {
+    "iso": "AM",
+    "column": "sms.general.compliance-considerations",
+    "before": "Sender ID Compliance\nSender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries.",
+    "after": "Sender ID Compliance\nSender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries."
+   },
+   {
+    "iso": "AM",
+    "column": "sms.alpha.global-pre-registration.operator-network-capability",
+    "before": "Required for Telecom (Beeline) and Viva Cell MTS",
+    "after": "Required for Telecom Armenia (Beeline) and Viva Cell MTS"
+   },
+   {
+    "iso": "AM",
+    "column": "sms.alpha.dynamic.operator-network-capability",
+    "before": "Not Supported for Telecom (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
+    "after": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks"
+   },
+   {
+    "iso": "AM",
+    "column": "sms.alpha.dynamic.twilio-supported",
+    "before": "Supported\nLearn more",
+    "after": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks\nLearn more"
+   },
+   {
+    "iso": "AM",
+    "column": "sms.alpha.global-pre-registration.best-practices",
+    "before": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
+    "after": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID."
+   },
+   {
+    "iso": "AM",
+    "column": "sms.alpha.dynamic.best-practices",
+    "before": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
+    "after": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID."
+   },
+   {
+    "iso": "AM",
+    "column": "sms.numbers.long-code-international.operator-network-capability",
+    "before": "Not Supported Telecom (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
+    "after": "Not Supported Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks"
+   },
+   {
+    "iso": "AM",
+    "column": "sms.numbers.long-code-international.twilio-supported",
+    "before": "Supported",
+    "after": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks"
+   },
+   {
+    "iso": "AM",
+    "column": "sms.numbers.long-code-international.best-practices",
+    "before": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
+    "after": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID."
+   }
+  ]
+ },
+ {
   "date": "2026-11-30T19:27:06.459Z",
   "previous": "2026-11-23T18:23:04.769Z",
   "changes": [
