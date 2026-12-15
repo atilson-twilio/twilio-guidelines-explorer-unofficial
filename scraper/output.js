@@ -28,7 +28,8 @@ export const LOCAL = {
 };
 const CHANGELOG_RUNS_KEPT = 52;
 const CHANGELOG_RUNS_IN_UI = 8;
-const COL_DERIVED = /^wr\.check\./;
+// Derived columns only repeat changes already recorded for the columns they are built from.
+const COL_DERIVED = /^(wr\.check|rcs\.summary)\./;
 
 export const readJson = (file, fallback) => (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : fallback);
 
@@ -40,7 +41,7 @@ export function writeFile(file, content) {
 /** Record changes since `prev` in the changelog and write one set of output files. Returns the changes. */
 export function writeOutputs(prev, next, files = PUBLIC) {
   // Columns new in this run (e.g. the first Weather Report merge) aren't "changes", and the
-  // derived cross-check column would only repeat changes already recorded for its inputs.
+  // derived columns (see COL_DERIVED) would only repeat changes already recorded for their inputs.
   const known = new Set(prev?.columns.map((c) => c.id));
   const changes = diff(prev, next).filter((ch) => ch.column === "*" || (known.has(ch.column) && !COL_DERIVED.test(ch.column)));
   // A new local changelog starts from the public one, so the guideline history carries over.

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-18T16:38:15.964Z",
+ "generatedAt": "2026-12-14T23:05:57.408Z",
  "sources": {
   "sms": "https://www.twilio.com/en-us/guidelines/sms",
   "voice": "https://www.twilio.com/en-us/guidelines/voice",
@@ -203,7 +203,7 @@
    "label": "Use case restrictions",
    "description": "",
    "kind": "text",
-   "coverage": 20
+   "coverage": 19
   },
   {
    "id": "sms.alpha.dynamic.use-case-restrictions",
@@ -214,7 +214,7 @@
    "label": "Use case restrictions",
    "description": "",
    "kind": "text",
-   "coverage": 79
+   "coverage": 80
   },
   {
    "id": "sms.alpha.global-pre-registration.best-practices",
@@ -577,7 +577,7 @@
    "label": "Sender ID preserved",
    "description": "In some countries sender IDs for certain sender types are not preserved and are changed for compliance and/or deliverability reasons. In these countries mobile subscribers will see a different ‘from sender ID’ than the one sent by you.",
    "kind": "status",
-   "coverage": 21
+   "coverage": 20
   },
   {
    "id": "sms.numbers.long-code-domestic.provisioning-time",
@@ -610,7 +610,7 @@
    "label": "Provisioning time",
    "description": "Provisioning is the process of getting the sender ID approved and registered with mobile networks (depending on country requirements). Provisioning time is how long this process takes in the given country.",
    "kind": "text",
-   "coverage": 19
+   "coverage": 18
   },
   {
    "id": "sms.numbers.long-code-domestic.ucs-2-support",
@@ -643,7 +643,7 @@
    "label": "UCS-2 support",
    "description": "",
    "kind": "status",
-   "coverage": 14
+   "coverage": 13
   },
   {
    "id": "sms.numbers.long-code-domestic.use-case-restrictions",
@@ -665,7 +665,7 @@
    "label": "Use case restrictions",
    "description": "",
    "kind": "text",
-   "coverage": 80
+   "coverage": 78
   },
   {
    "id": "sms.numbers.short-code.use-case-restrictions",
@@ -698,7 +698,7 @@
    "label": "Best practices",
    "description": "",
    "kind": "text",
-   "coverage": 88
+   "coverage": 86
   },
   {
    "id": "sms.numbers.short-code.best-practices",
@@ -1095,6 +1095,107 @@
    "description": "",
    "kind": "text",
    "coverage": 2
+  },
+  {
+   "id": "rcs.pricing.outbound-text",
+   "label": "Outbound text",
+   "description": "Twilio list price per outbound RCS text message (USD): RCS Basic in most countries, RCS Rich (charged per segment) in the US and Canada. From the country's Twilio pricing page; carrier fees may apply.",
+   "channel": "rcs",
+   "group": "pricing",
+   "groupLabel": "RCS pricing",
+   "sub": null,
+   "kind": "price",
+   "numeric": true,
+   "coverage": 22
+  },
+  {
+   "id": "rcs.pricing.outbound-rich",
+   "label": "Outbound rich",
+   "description": "Twilio list price per outbound rich RCS message (USD): RCS Single in most countries, RCS Rich Media in the US and Canada. From the country's Twilio pricing page; carrier fees may apply.",
+   "channel": "rcs",
+   "group": "pricing",
+   "groupLabel": "RCS pricing",
+   "sub": null,
+   "kind": "price",
+   "numeric": true,
+   "coverage": 22
+  },
+  {
+   "id": "rcs.pricing.inbound",
+   "label": "Inbound",
+   "description": "Twilio list price per inbound RCS message (USD). From the country's Twilio pricing page.",
+   "channel": "rcs",
+   "group": "pricing",
+   "groupLabel": "RCS pricing",
+   "sub": null,
+   "kind": "price",
+   "numeric": true,
+   "coverage": 22
+  },
+  {
+   "id": "rcs.summary.key-requirements",
+   "label": "Key requirements",
+   "description": "Documents and checks this country asks for beyond Twilio's standard RCS requirements. Derived from Twilio's wording by keyword: a reading aid only; click for the full text.",
+   "kind": "tags",
+   "none": "Standard requirements only",
+   "from": [
+    "rcs.guidelines.requirements",
+    "rcs.guidelines.restrictions",
+    "rcs.guidelines.prerequisites",
+    "rcs.guidelines.pricing"
+   ],
+   "channel": "rcs",
+   "group": "summary",
+   "groupLabel": "RCS summary",
+   "sub": null,
+   "coverage": 22
+  },
+  {
+   "id": "rcs.summary.carrier-requirements",
+   "label": "Carrier-specific requirements",
+   "description": "The part of Twilio's Requirements text that is specific to this country (the standard requirements are left out). Click for the full text.",
+   "kind": "text",
+   "from": [
+    "rcs.guidelines.requirements"
+   ],
+   "channel": "rcs",
+   "group": "summary",
+   "groupLabel": "RCS summary",
+   "sub": null,
+   "coverage": 22
+  },
+  {
+   "id": "rcs.summary.approval",
+   "label": "Approval path",
+   "description": "Who reviews an RCS sender after Twilio's internal review, from Twilio's Timeframe text.",
+   "kind": "text",
+   "from": [
+    "rcs.guidelines.timeframe"
+   ],
+   "channel": "rcs",
+   "group": "summary",
+   "groupLabel": "RCS summary",
+   "sub": null,
+   "coverage": 22
+  },
+  {
+   "id": "rcs.summary.other",
+   "label": "Other differences",
+   "description": "Prerequisites, restrictions, pricing notes, next steps, regulatory bodies and other options that differ from Twilio's standard RCS text for this country. Click for the full text.",
+   "kind": "text",
+   "from": [
+    "rcs.guidelines.prerequisites",
+    "rcs.guidelines.restrictions",
+    "rcs.guidelines.pricing",
+    "rcs.guidelines.next-steps",
+    "rcs.guidelines.regulatory-bodies",
+    "rcs.guidelines.other-options"
+   ],
+   "channel": "rcs",
+   "group": "summary",
+   "groupLabel": "RCS summary",
+   "sub": null,
+   "coverage": 5
   },
   {
    "id": "porting.guidelines.portable-numbers",
@@ -3001,16 +3102,16 @@
      "s": "info"
     },
     "sms.general.compliance-considerations": {
-     "t": "Sender ID Compliance\nSender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries.",
-     "h": "<p><b>Sender ID Compliance</b></p> <p>Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.</p> <p>&nbsp;</p> <p><b>Additional Phone Numbers and Sender ID Guidelines</b></p> <p>Twilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:</p> <ol><li><p>Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.</p> </li><li><p>Only communicate during an end-user’s daytime hours unless it is urgent.</p> </li><li><p>SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.</p> </li><li>Do not contact end-users on do-not-call or do-not-disturb registries.</li></ol>",
+     "t": "Sender ID Compliance\nSender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries.",
+     "h": "<p><b>Sender ID Compliance</b></p> <p>Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.</p> <p>&nbsp;</p> <p><b>Additional Phone Numbers and Sender ID Guidelines</b></p> <p>Twilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:</p> <ol><li><p>Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.</p> </li><li><p>Only communicate during an end-user’s daytime hours unless it is urgent.</p> </li><li><p>SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.</p> </li><li>Do not contact end-users on do-not-call or do-not-disturb registries.</li></ol>",
      "s": "info"
     },
     "sms.alpha.global-pre-registration.operator-network-capability": {
-     "t": "Required for Telecom (Beeline) and Viva Cell MTS",
+     "t": "Required for Telecom Armenia (Beeline) and Viva Cell MTS",
      "s": "required"
     },
     "sms.alpha.dynamic.operator-network-capability": {
-     "t": "Not Supported for Telecom (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
+     "t": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
      "s": "no"
     },
     "sms.alpha.global-pre-registration.twilio-supported": {
@@ -3019,9 +3120,9 @@
      "s": "yes"
     },
     "sms.alpha.dynamic.twilio-supported": {
-     "t": "Supported\nLearn more",
-     "h": "<p>Supported<br> <a href=\"https://support.twilio.com/hc/en-us/articles/223133967-Change-the-From-number-or-Sender-ID-for-Sending-SMS-Messages\" target=\"_blank\" rel=\"noopener noreferrer\">Learn more</a></p>",
-     "s": "yes"
+     "t": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks\nLearn more",
+     "h": "<p>Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS</p> <p>Supported for the rest of the Armenia networks</p> <p><a href=\"https://support.twilio.com/hc/en-us/articles/223133967-Change-the-From-number-or-Sender-ID-for-Sending-SMS-Messages\" target=\"_blank\" rel=\"noopener noreferrer\">Learn more</a></p>",
+     "s": "no"
     },
     "sms.alpha.global-pre-registration.sender-id-preserved": {
      "t": "Yes",
@@ -3056,11 +3157,11 @@
      "s": "info"
     },
     "sms.alpha.global-pre-registration.best-practices": {
-     "t": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
+     "t": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
      "s": "info"
     },
     "sms.alpha.dynamic.best-practices": {
-     "t": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
+     "t": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
      "s": "info"
     },
     "sms.numbers.long-code-domestic.operator-network-capability": {
@@ -3068,7 +3169,7 @@
      "s": "no"
     },
     "sms.numbers.long-code-international.operator-network-capability": {
-     "t": "Not Supported Telecom (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
+     "t": "Not Supported Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
      "s": "no"
     },
     "sms.numbers.short-code.operator-network-capability": {
@@ -3080,8 +3181,8 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.twilio-supported": {
-     "t": "Supported",
-     "s": "yes"
+     "t": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
+     "s": "no"
     },
     "sms.numbers.short-code.twilio-supported": {
      "t": "---",
@@ -3140,7 +3241,7 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.best-practices": {
-     "t": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
+     "t": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
      "s": "info"
     },
     "sms.numbers.short-code.best-practices": {
@@ -3602,8 +3703,8 @@
      "s": "info"
     },
     "porting.guidelines.restrictions": {
-     "t": "• Most of International Phone Numbers have Voice capability only. Only Mobile numbers have Voice and SMS capabilities.\n• To port Category-C geographic numbers with associated ranges, port those numbers together or disassociate them prior to porting. To expedite, confirm the category of your geographic numbers with your current service provider prior to submitting your porting request.\n• For mobile numbers, we support porting from most of the carriers. If you are billed by a reseller. Kindly reach out to the reseller to confirm the underlying carrier of the number. As all port request is submitted directly to the carrier for approval.",
-     "h": "<ul><li>Most of International Phone Numbers have Voice capability only. Only Mobile numbers have Voice and SMS capabilities.</li><li>To port Category-C geographic numbers with associated ranges, port those numbers together or disassociate them prior to porting. To expedite, confirm the category of your geographic numbers with your current service provider prior to submitting your porting request.</li><li>For&nbsp;<b>mobile numbers</b>,&nbsp;we support porting from most of the carriers. If you are billed by a reseller. Kindly reach out to the reseller to confirm the underlying carrier of the number. As all port request is submitted directly to the carrier for approval.</li></ul>",
+     "t": "• Most of International Phone Numbers have Voice capability only. Only Mobile numbers have Voice, SMS and MMS capabilities. Note: MMS for the ported number(s) will be enabled after 24 hours from the time of port completion.\n• To port Category-C geographic numbers with associated ranges, port those numbers together or disassociate them prior to porting. To expedite, confirm the category of your geographic numbers with your current service provider prior to submitting your porting request.\n• For mobile numbers, we support porting from most of the carriers. If you are billed by a reseller. Kindly reach out to the reseller to confirm the underlying carrier of the number. As all port request is submitted directly to the carrier for approval.",
+     "h": "<ul><li>Most of International Phone Numbers have Voice capability only. Only Mobile numbers have Voice, SMS and MMS capabilities. Note: MMS for the ported number(s) will be enabled after 24 hours from the time of port completion.&nbsp;</li><li>To port Category-C geographic numbers with associated ranges, port those numbers together or disassociate them prior to porting. To expedite, confirm the category of your geographic numbers with your current service provider prior to submitting your porting request.</li><li>For&nbsp;<b>mobile numbers</b>,&nbsp;we support porting from most of the carriers. If you are billed by a reseller. Kindly reach out to the reseller to confirm the underlying carrier of the number. As all port request is submitted directly to the carrier for approval.</li></ul>",
      "s": "info"
     },
     "porting.guidelines.required-information": {
@@ -3655,7 +3756,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/at/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/at/porting",
     "portingFaq": "https://help.twilio.com/articles/360058398814-Austria-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/at/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/at/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -3967,6 +4069,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Austria</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Austria</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Austria</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Brand verification letter",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "• Brand Verification Letter is required to be submitted to the carrier for review.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -5234,7 +5370,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/be/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/be/porting",
     "portingFaq": "https://help.twilio.com/articles/360047480174-Belgium-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/be/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/be/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/be#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -5547,6 +5684,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.1667 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.1667</li><li><b>RCS Single outbound:</b> $0.3834</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/be#rcs-pricing\">Twilio RCS pricing for Belgium</a></p>",
+     "s": "info",
+     "n": 0.1667
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.3834 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.1667</li><li><b>RCS Single outbound:</b> $0.3834</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/be#rcs-pricing\">Twilio RCS pricing for Belgium</a></p>",
+     "s": "info",
+     "n": 0.3834
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.1667</li><li><b>RCS Single outbound:</b> $0.3834</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/be#rcs-pricing\">Twilio RCS pricing for Belgium</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Agent verification form",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "• An Agent Verification Form will need to be completed with your company details.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -5798,8 +5969,8 @@
      "s": "yes"
     },
     "sms.alpha.dynamic.sender-id-preserved": {
-     "t": "Yes",
-     "s": "yes"
+     "t": "No",
+     "s": "no"
     },
     "sms.alpha.global-pre-registration.provisioning-time": {
      "t": "3 weeks",
@@ -5818,19 +5989,19 @@
      "s": "yes"
     },
     "sms.alpha.global-pre-registration.use-case-restrictions": {
-     "t": "For MTN network specifically, Alphanumeric Sender IDs are only supported through pre-registration.\nPromotional content is not allowed to be registered",
-     "s": "info"
+     "t": "",
+     "s": "na"
     },
     "sms.alpha.dynamic.use-case-restrictions": {
-     "t": "N/A",
-     "s": "na"
+     "t": "For MTN network specifically, Alphanumeric Sender IDs are only supported through pre-registration.\nPromotional content is not allowed to be registered",
+     "s": "info"
     },
     "sms.alpha.global-pre-registration.best-practices": {
      "t": "Please refrain from requesting generic sender IDs to avoid being blocked by network operators.",
      "s": "info"
     },
     "sms.alpha.dynamic.best-practices": {
-     "t": "N/A",
+     "t": "",
      "s": "na"
     },
     "sms.numbers.long-code-domestic.operator-network-capability": {
@@ -7009,7 +7180,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/br/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/br/porting",
     "portingFaq": "https://help.twilio.com/articles/360053581833-Brazil-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/br/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/br/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -7037,8 +7209,8 @@
      "s": "info"
     },
     "sms.general.compliance-considerations": {
-     "t": "The Superior Electoral Court (Tribunal Superior Electoral - TSE) established that certain messages containing political-electoral propaganda are not permitted. This measure is in effect, and Twilio follows all applicable laws and regulations.\nAs a best practice when sending SMS to smaller or regional operators, such as Surf Telecom in Brazil, we recommend avoiding the use of special GSM-7 characters. These networks may have limited character set support, which can result in characters being removed, replaced, or messages being encoded differently to ensure delivery.\nOi does not support delivery report. Several major carriers in Brazil substitute accented characters for ASCII equivalents. Oi, NEXTEL, and CTBC (Algar) do not support unicode. Sending marketing messages outside the hours of 09:00 and 22:00 local time and all day on Sunday is prohibited. Be aware that Brazil spans three time zones. Messages promoting contests or telecommunication services are prohibited. Sending adult content, controlled substance, and cannabis related content are also strictly prohibited.\nMessage delivery to M2M numbers is on best effort basis only.\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end user before sending any communication to them, particular for marketing or other non-essential communications.\n• Only communicate during an end user's daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end user's local language.\n• Do not contact end users on do-not-call or do-not-disturb registries.",
-     "h": "<p><i>The Superior Electoral Court (Tribunal Superior Electoral - TSE) established that certain messages containing political-electoral propaganda are not permitted. This measure is in effect, and Twilio follows all applicable laws and regulations.&nbsp;</i></p> <p>As a best practice when sending SMS to smaller or regional operators, such as Surf Telecom in Brazil, we recommend avoiding the use of special GSM-7 characters. These networks may have limited character set support, which can result in characters being removed, replaced, or messages being encoded differently to ensure delivery.</p> <p>Oi does not support delivery report. Several major carriers in Brazil substitute accented characters for ASCII equivalents. Oi, NEXTEL, and CTBC (Algar) do not support unicode. Sending marketing messages outside the hours of 09:00 and 22:00 local time and all day on Sunday is prohibited. Be aware that Brazil spans three time zones. Messages promoting contests or telecommunication services are prohibited. Sending adult content, controlled substance, and cannabis related content are also strictly prohibited.</p> <p>Message delivery to M2M numbers is on best effort basis only.</p> <p>Twilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:</p> <ol><li>Get opt-in consent from each end user before sending any communication to them, particular for marketing or other non-essential communications.</li><li>Only communicate during an end user's daytime hours unless it is urgent.</li><li>SMS campaigns should support HELP/STOP messages, and similar messages, in the end user's local language.</li><li>Do not contact end users on do-not-call or do-not-disturb registries.</li></ol>",
+     "t": "The Superior Electoral Court (Tribunal Superior Electoral - TSE) established that certain messages containing political-electoral propaganda are not permitted. This measure is in effect, and Twilio follows all applicable laws and regulations.\nAs a best practice when sending SMS to smaller or regional operators, such as Surf Telecom in Brazil, we recommend avoiding the use of special GSM-7 characters. These networks may have limited character set support, which can result in characters being removed, replaced, or messages being encoded differently to ensure delivery.\nOi does not support delivery report. Several major carriers in Brazil substitute accented characters for ASCII equivalents. Oi, NEXTEL, and CTBC (Algar) do not support unicode. Sending marketing messages outside the hours of 09:00 and 22:00 local time and all day on Sunday is prohibited. Be aware that Brazil spans three time zones. Messages promoting contests or telecommunication services are prohibited. Sending adult content, controlled substance, and cannabis related content are also strictly prohibited.\nMessages related to betting, online casino games, or their advertising are prohibited in Brazil, including promotional, transactional, and one-time passcode (OTP) traffic.\nMessage delivery to M2M numbers is on best effort basis only.\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end user before sending any communication to them, particular for marketing or other non-essential communications.\n• Only communicate during an end user's daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end user's local language.\n• Do not contact end users on do-not-call or do-not-disturb registries.",
+     "h": "<p><i>The Superior Electoral Court (Tribunal Superior Electoral - TSE) established that certain messages containing political-electoral propaganda are not permitted. This measure is in effect, and Twilio follows all applicable laws and regulations.&nbsp;</i></p> <p>As a best practice when sending SMS to smaller or regional operators, such as Surf Telecom in Brazil, we recommend avoiding the use of special GSM-7 characters. These networks may have limited character set support, which can result in characters being removed, replaced, or messages being encoded differently to ensure delivery.</p> <p>Oi does not support delivery report. Several major carriers in Brazil substitute accented characters for ASCII equivalents. Oi, NEXTEL, and CTBC (Algar) do not support unicode. Sending marketing messages outside the hours of 09:00 and 22:00 local time and all day on Sunday is prohibited. Be aware that Brazil spans three time zones. Messages promoting contests or telecommunication services are prohibited. Sending adult content, controlled substance, and cannabis related content are also strictly prohibited.<br> <br> Messages related to betting, online casino games, or their advertising are prohibited in Brazil, including promotional, transactional, and one-time passcode (OTP) traffic.<br> <br> Message delivery to M2M numbers is on best effort basis only.</p> <p>Twilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:</p> <ol><li>Get opt-in consent from each end user before sending any communication to them, particular for marketing or other non-essential communications.</li><li>Only communicate during an end user's daytime hours unless it is urgent.</li><li>SMS campaigns should support HELP/STOP messages, and similar messages, in the end user's local language.</li><li>Do not contact end users on do-not-call or do-not-disturb registries.</li></ol>",
      "s": "info"
     },
     "sms.alpha.global-pre-registration.operator-network-capability": {
@@ -7340,6 +7512,40 @@
      "u": [
       "https://help.twilio.com/articles/4425028701467"
      ]
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Brazil</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Brazil</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Brazil</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Brand approval email\nCompany registration details\nDemo video\nOnboarding by form, not Console\nSeparate sender for this country",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "To get started in Brazil, submit this form\nPlease ensure to read the form instructions carefully and check each entry before submission. This will help avoid back and forth and potential rejection due to this.\n• RCS Senders in Brazil may experience up to 60 minutes of downtime annually during a maintenance window. Twilio will provide a 30-day advance notice for this. During this period, all messages will default to SMS delivery instead of RCS.\nIf you plan to use RCS in a region other than Brazil, you can directly submit your RCS sender through Twilio's Console. For more information, please review our documentation.\n• You need to provide your CNPJ (Cadastro Nacional da Pessoa Jurídica), which is the Brazilian business registration number. It consists of 14 digits and is used to identify legal entities in Brazil for tax purposes.\n• You are required to send a brand approval email. If you are an Independent Software Vendor (ISV), you are also required to obtain and send the brand approval from your end-client. The Twilio RCS team will provide the necessary guidance for this step during the onboarding process.\n• Demo video illustrating the RCS messages flow. You can either submit or provide approval to the Onboarding team for the creation of a demo video illustrating the RCS messages flow. The Twilio RCS Onboarding team will provide the necessary guidance for this step.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "Restrictions: RCS messaging in Brazil requires creating an RCS Sender specifically for use in Brazil.\nThis cannot be done in the Twilio Console and requires manual steps.\nBrazil RCS Senders cannot be used to send messages in other countries.\nContent Restrictions:\nThe content restrictions for messaging in Brazil are strict and heavily regulated, primarily by the National Telecommunications Agency (ANATEL). Since major carriers like Vivo, Claro, and TIM all adhere to these national guidelines, the restrictions are consistent across the networks.\nFor both Short Code and RCS, the following content is prohibited or highly restricted:\n• Political Content: Messages promoting political causes, campaigns, or individual politicians.\n• Religious Content: Any messages that are religious in nature.\n• Adult Content: Sexually explicit material or messages.\n• Illegal Activities/Products: Content related to controlled substances, illegal products, or services.\n• Gambling / Casinos: Promoting gambling services, betting, or lotteries.If the brand does betting or is a casino, they need to be approved by the Brazilian government, you can check the approval here.\n• Multilevel Trading/Schemes: Messages related to \"get rich quick\" or pyramid schemes.\n• Third-Party Rights Violations: Content that breaches intellectual property rights, copyrights, or registered trademarks.\n• Unsolicited Promotion (Spam): Any commercial or promotional message sent without the recipient's explicit consent (opt-in).",
+     "s": "info"
     }
    }
   },
@@ -8811,7 +9017,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/ca/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/ca/porting",
     "portingFaq": "https://help.twilio.com/articles/226194747-Canada-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/ca/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/ca/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/us#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -9159,6 +9366,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0083 · RCS Rich",
+     "h": "<ul><li><b>RCS Rich outbound:</b> $0.0083</li><li><b>RCS Rich inbound:</b> $0.0083</li><li><b>RCS Rich Media outbound:</b> $0.022</li><li><b>RCS Rich Media inbound:</b> $0.0165</li></ul><p><i>RCS Rich text messages are charged per segment and RCS Rich Media is charged per message. Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. RCS senders launching on US carriers are subject to carrier onboarding fees. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Learn more.</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/us#rcs-pricing\">Twilio RCS pricing for Canada</a></p>",
+     "s": "info",
+     "n": 0.0083
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.022 · RCS Rich Media",
+     "h": "<ul><li><b>RCS Rich outbound:</b> $0.0083</li><li><b>RCS Rich inbound:</b> $0.0083</li><li><b>RCS Rich Media outbound:</b> $0.022</li><li><b>RCS Rich Media inbound:</b> $0.0165</li></ul><p><i>RCS Rich text messages are charged per segment and RCS Rich Media is charged per message. Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. RCS senders launching on US carriers are subject to carrier onboarding fees. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Learn more.</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/us#rcs-pricing\">Twilio RCS pricing for Canada</a></p>",
+     "s": "info",
+     "n": 0.022
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0083 · RCS Rich\n$0.0165 · RCS Rich Media",
+     "h": "<ul><li><b>RCS Rich outbound:</b> $0.0083</li><li><b>RCS Rich inbound:</b> $0.0083</li><li><b>RCS Rich Media outbound:</b> $0.022</li><li><b>RCS Rich Media inbound:</b> $0.0165</li></ul><p><i>RCS Rich text messages are charged per segment and RCS Rich Media is charged per message. Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. RCS senders launching on US carriers are subject to carrier onboarding fees. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Learn more.</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/us#rcs-pricing\">Twilio RCS pricing for Canada</a></p>",
+     "s": "info",
+     "n": 0.0083
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Company registration details\nVolume forecast\nExisting SMS sender or campaign",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "1. RCS Sender: Create an RCS sender in the Twilio Console by following the steps here. Carriers verify the sender’s public details, such as display name and logo, to ensure authenticity.\n2. Brand Verification: Brand and asset vetting is performed by Twilio. This vetting is done on the brand assets to ensure that the information is correct. We collect all of this information during the onboarding process, and until this part is completed, we are unable to proceed with any carrier onboarding.\n3. Carrier-specific requirements: After you submit the sender, we will collect additional information to onboard your RCS sender(s) with major Canada carriers.\n• Campaign Description\n• RCS message types you plan to send\n• Opt-In details\n• Existing Short Code, Toll Free, or 10DLC Campaign\n• Expected RCS traffic\n• Sample messages for mandatory keywords\n• Company legal information\n4. Compliance: Carriers in Canada have indicated that they are seeking A2P-level standards for onboarding, even though they have not yet established their own onboarding standards for RCS. In the meantime, following the Best Practices for Canadian Application-to-Person Messaging Programs, remains the best available industry documentation for Compliance.\nOpt-in / Messaging Flow / Call to Action\nWhen sharing the consent flows for RCS, we expect a detailed explanation of how consent is being collected, including any links or screenshots of the opt-in flow that show the exact steps the consumer is taking.\n• For example, if we receive an explanation that consent is being gathered via a paper form but the form itself is not uploaded, we are unable to validate that the form is compliant with carrier standards. In such cases, we would need a hosted image of the documentation.\nWhen reviewing opt-in flows, we will check the following three categories:\n• Consent Level\n• Proper Disclosures\n• Link to Terms & Conditions and Privacy Policy\nThe Canadian Telecommunications Association (CTA) and the carriers are aligned on the consent requirements applicable to each type of messaging being sent. Twilio will work with you directly to ensure that you are gathering the proper level of consent and will guide you through the specific requirements and process.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → Google, CTA, carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "Prerequisites: • Fallback SMS Sender: It is recommended to have a live SMS-capable sender, such as a Short Code, Toll-Free or 10DLC, to message devices that are not RCS-capable. Twilio offers built-in fallback.\nRestrictions: Content Restrictions: See the Forbidden Message Categories in Canada. The following are the major categories:\n• High-risk financial services\n• Third-party lead generation services and marketing\n• Debt collection or forgiveness\n• “Get rich quick” schemes\n• Illegal substances/articles\n• Prescription drugs\n• Gambling\n• \"S.H.A.F.T.\" use cases and electronic smoking devices\nNote there are currently certain categories that Google does not allow, even though these categories have historically been supported by Canada carriers. The following use cases fall into this category:\n• Political content\n• Tobacco\n• Alcohol\n• Gambling and games\n• Healthcare related products and services\nRegulatory bodies: Compliance is a critical aspect of business messaging in Canada. Several regulatory and industry bodies oversee messaging, and Twilio helps you adhere to their guidelines.\nMultiple entities determine what is or is not permitted on a given RCS sender.\n• Twilio will not approve RCS applications that violate Twilio’s AUP.\n• The Canadian Telecommunications Association is the primary trade association representing Canada’s wireless and wireline service providers.\n• Canada's anti-spam legislation (CASL) protects consumers and businesses from the misuse of digital technology, including spam and other electronic threats.\nEach carrier may approve or reject any use case on their network, even if all requirements are met.\nOther options: 10DLCs (10-digit long codes), Toll-Free numbers and Short Codes are the best alternatives for messaging in Canada.",
+     "s": "info"
     }
    }
   },
@@ -11989,7 +12230,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/cz/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/cz/porting",
     "portingFaq": "https://help.twilio.com/articles/360060201633-Czech-Republic-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/cz/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/cz/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -12302,6 +12544,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Czech Republic</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Czech Republic</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Czech Republic</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Standard requirements only",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "None beyond the standard requirements",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -12502,7 +12778,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/dk/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/dk/porting",
     "portingFaq": "https://help.twilio.com/articles/360058288434-Denmark-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/dk/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/dk/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -12814,6 +13091,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Denmark</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Denmark</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Denmark</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Standard requirements only",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "None beyond the standard requirements",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -15711,7 +16022,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/fr/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/fr/porting",
     "portingFaq": "https://help.twilio.com/articles/360045761634-France-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/fr/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/fr/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/fr#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -16042,6 +16354,40 @@
      "u": [
       "https://help.twilio.com/articles/1260803521969"
      ]
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0798 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0798</li><li><b>RCS Single outbound:</b> $0.1835</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/fr#rcs-pricing\">Twilio RCS pricing for France</a></p>",
+     "s": "info",
+     "n": 0.0798
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.1835 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0798</li><li><b>RCS Single outbound:</b> $0.1835</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/fr#rcs-pricing\">Twilio RCS pricing for France</a></p>",
+     "s": "info",
+     "n": 0.1835
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0798</li><li><b>RCS Single outbound:</b> $0.1835</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/fr#rcs-pricing\">Twilio RCS pricing for France</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Attestation letter\nPremium-rate number check",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "• Premium Rate Numbers: You need to confirm whether the phone number you plan to use for the RCS sender display is a premium rate number. If it is, the pricing or rate must be clearly indicated in the phone number label.\n• Attestation Letter: An Attestation Letter will need to be completed with your company details.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -16986,7 +17332,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/de/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/de/porting",
     "portingFaq": "https://help.twilio.com/articles/360052800574-Germany-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/de/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/de/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/de#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -17309,6 +17656,40 @@
      "u": [
       "https://help.twilio.com/articles/1260803518849"
      ]
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.112 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.112</li><li><b>RCS Single outbound:</b> $0.2576</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/de#rcs-pricing\">Twilio RCS pricing for Germany</a></p>",
+     "s": "info",
+     "n": 0.112
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2576 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.112</li><li><b>RCS Single outbound:</b> $0.2576</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/de#rcs-pricing\">Twilio RCS pricing for Germany</a></p>",
+     "s": "info",
+     "n": 0.2576
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.112</li><li><b>RCS Single outbound:</b> $0.2576</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/de#rcs-pricing\">Twilio RCS pricing for Germany</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Brand verification letter\nLocal-language content\nLocal contact number\nWebsite, ToS & privacy policy",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "• Terms of Service & Privacy Policy: They must be in German or easily translatable to German.\n• Website: The RCS agent must have an active website.\n• Support Contact: Include either a support email or a phone number. If providing a phone number, it must be a valid and active German number (+49), as the carrier may call to verify its functionality.\n• Brand Verification Letter: The customer must submit a Brand Verification Letter.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -19364,8 +19745,8 @@
      "s": "no"
     },
     "sms.general.twilio-concatenated-message-support": {
-     "t": "No",
-     "s": "no"
+     "t": "Yes",
+     "s": "yes"
     },
     "sms.general.message-length": {
      "t": "-----",
@@ -19446,7 +19827,7 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.operator-network-capability": {
-     "t": "Not Supported",
+     "t": "Not supported for MTN and Sotelgui network\nSupported for rest other networks.",
      "s": "no"
     },
     "sms.numbers.short-code.operator-network-capability": {
@@ -19458,8 +19839,8 @@
      "s": "no"
     },
     "sms.numbers.long-code-international.twilio-supported": {
-     "t": "Supported",
-     "s": "yes"
+     "t": "Not supported for MTN and Sotelgui network\nSupported for rest other networks.",
+     "s": "no"
     },
     "sms.numbers.short-code.twilio-supported": {
      "t": "Not Supported",
@@ -19506,7 +19887,7 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.use-case-restrictions": {
-     "t": "Numeric International sender ID is not supported to the MTN network in Guinea. Messages submitted with numeric would result in delivery failure. Send only with alphanumeric sender ID to this network.",
+     "t": "Numeric International sender ID is not supported to the MTN and Sotelgui network in Guinea. Messages submitted with numeric would result in delivery failure. Send only with alphanumeric sender ID to this network.",
      "s": "info"
     },
     "sms.numbers.short-code.use-case-restrictions": {
@@ -19518,7 +19899,7 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.best-practices": {
-     "t": "Twilio suggests using a pre-registered Alphanumeric Sender ID in Guinea",
+     "t": "Twilio suggests using a pre-registered Alphanumeric Sender ID for MTN and Sotelgui network in Guinea",
      "s": "info"
     },
     "sms.numbers.short-code.best-practices": {
@@ -21077,8 +21458,8 @@
    },
    "values": {
     "sms.general.two-way-sms-supported": {
-     "t": "Yes",
-     "s": "yes"
+     "t": "No",
+     "s": "no"
     },
     "sms.general.number-portability-available": {
      "t": "Yes",
@@ -21101,8 +21482,8 @@
      "s": "info"
     },
     "sms.general.compliance-considerations": {
-     "t": "Twilio offers SMS delivery to India through both International and Domestic gateways.\nInternational:\n• No DLT registration is required.\n• Messages are transmitted via mobile operators’ International Long Distance Operator (ILDO) connections.\n• Messages are sent using random ILDO-approved short codes in the format 5NNNN—5NNNNNNNN (e.g., 54321).\n• Messages from international customers bypass India’s Do-Not-Disturb (DND) database and are delivered without any time-of-day restrictions.\nDomestic:\n• Completion of company and Sender ID registration within the mobile operators’ DLT portal is necessary before submitting a registration request to Twilio.\n• Messages will be delivered with the customer’s DLT-registered Alphanumeric Sender ID.\n• Currently, Twilio only supports registration for DLT-registered Alphanumeric Sender IDs but is exploring adding support for promotional messages via DLT-approved 6-digit Sender ID in the near future.\nSending firearms, gambling, adult content, money/loan, political, religious, controlled substance, cannabis, and alcohol related content is strictly prohibited. Sending messages with shortened URL is not allowed.\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries.\n• Sending gambling related content is strictly prohibited.",
-     "h": "<p><br> Twilio offers SMS delivery to India through both International and Domestic gateways.<br> <br> <b>International:</b></p> <ul><li>No DLT registration is required.</li><li>Messages are transmitted via mobile operators’ International Long Distance Operator (ILDO) connections.</li><li>Messages are sent using random ILDO-approved short codes in the format 5NNNN—5NNNNNNNN (e.g., 54321).</li><li>Messages from international customers bypass India’s Do-Not-Disturb (DND) database and are delivered without any time-of-day restrictions.</li></ul> <p><b>Domestic:</b></p> <ul><li>Completion of company and Sender ID registration within the mobile operators’ DLT portal is necessary before submitting a registration request to Twilio.</li><li>Messages will be delivered with the customer’s DLT-registered Alphanumeric Sender ID.</li><li>Currently, Twilio only supports registration for DLT-registered Alphanumeric Sender IDs but is exploring adding support for promotional messages via DLT-approved 6-digit Sender ID in the near future.</li></ul> <p><br> Sending firearms, gambling, adult content, money/loan, political, religious, controlled substance, cannabis, and alcohol related content is strictly prohibited. Sending messages with shortened URL is not allowed.</p> <p>Twilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:</p> <ol><li>Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.</li><li>Only communicate during an end-user’s daytime hours unless it is urgent.</li><li>SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.</li><li>Do not contact end-users on do-not-call or do-not-disturb registries.</li><li>Sending gambling related content is strictly prohibited.</li></ol>",
+     "t": "Twilio offers SMS delivery to India through both International and Domestic gateways.\nInternational:\n• No DLT registration is required.\n• Messages are transmitted via mobile operators’ International Long Distance Operator (ILDO) connections.\n• Messages are sent using random ILDO-approved short codes in the format 5NNNN—5NNNNNNNN (e.g., 54321).\n• Messages from international customers bypass India’s Do-Not-Disturb (DND) database and are delivered without any time-of-day restrictions.\nDomestic:\n• Completion of company and Sender ID registration within the mobile operators’ DLT portal is necessary before submitting a registration request to Twilio.\n• Messages will be delivered with the customer’s DLT-registered Alphanumeric Sender ID.\n• Currently, Twilio only supports registration for DLT-registered Alphanumeric Sender IDs but is exploring adding support for promotional messages via DLT-approved 6-digit Sender ID in the near future.\nVariable Tagging & Whitelisting (New)\nPer TRAI’s November 2025 directive, all SMS templates must now meet validation requirements:\n1. Mandatory Pre-tagging: Generic variables (e.g., {#var#}) are no longer permitted. When creating a new template or editing an existing one in your telecom operator's DLT portal, every variable field in an SMS template must be assigned a standardized tag (e.g., #numeric#, #url#, #cbn#) reflecting its exact content type and purpose.\nWhitelisted Content Only: Variable fields that direct customer action (URLs, app downloads, OTT links, callback numbers) will only be delivered if the destination is pre-whitelisted on the DLT platform.\n2. Automated Rejection: Any message containing data that does not match its pre-defined tag or purpose will be rejected by the carrier.Sending firearms, gambling, adult content, money/loan, political, religious, controlled substance, cannabis, and alcohol related content is strictly prohibited. Sending messages with shortened URL is not allowed.\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries.\n• Sending gambling related content is strictly prohibited.",
+     "h": "<p><br> Twilio offers SMS delivery to India through both International and Domestic gateways.<br> <br> <b>International:</b></p> <ul><li>No DLT registration is required.</li><li>Messages are transmitted via mobile operators’ International Long Distance Operator (ILDO) connections.</li><li>Messages are sent using random ILDO-approved short codes in the format 5NNNN—5NNNNNNNN (e.g., 54321).</li><li>Messages from international customers bypass India’s Do-Not-Disturb (DND) database and are delivered without any time-of-day restrictions.</li></ul> <p><b>Domestic:</b></p> <ul><li>Completion of company and Sender ID registration within the mobile operators’ DLT portal is necessary before submitting a registration request to Twilio.</li><li>Messages will be delivered with the customer’s DLT-registered Alphanumeric Sender ID.</li><li>Currently, Twilio only supports registration for DLT-registered Alphanumeric Sender IDs but is exploring adding support for promotional messages via DLT-approved 6-digit Sender ID in the near future.</li></ul> <p><br> <b>Variable Tagging &amp; Whitelisting (New)</b></p> <p>Per TRAI’s November 2025 directive, all SMS templates must now meet validation requirements:</p> <p>1. <b>Mandatory Pre-tagging:</b> Generic variables (e.g., {#var#}) are no longer permitted. When creating a new template or editing an existing one in your telecom operator's DLT portal, every variable field in an SMS template must be assigned a standardized tag (e.g., #numeric#, #url#, #cbn#) reflecting its exact content type and purpose.&nbsp;</p> <p><b>Whitelisted Content Only:</b> Variable fields that direct customer action (URLs, app downloads, OTT links, callback numbers)&nbsp; will only be delivered if the destination is pre-whitelisted on the DLT platform.</p> <p>2. <b>Automated Rejection:</b> Any message containing data that does not match its pre-defined tag or purpose will be rejected by the carrier.Sending firearms, gambling, adult content, money/loan, political, religious, controlled substance, cannabis, and alcohol related content is strictly prohibited. Sending messages with shortened URL is not allowed.</p> <p>&nbsp;</p> <p>Twilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:</p> <ol><li>Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.</li><li>Only communicate during an end-user’s daytime hours unless it is urgent.</li><li>SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.</li><li>Do not contact end-users on do-not-call or do-not-disturb registries.</li><li>Sending gambling related content is strictly prohibited.</li></ol>",
      "s": "info"
     },
     "sms.alpha.international-pre-registration.operator-network-capability": {
@@ -21167,7 +21548,7 @@
      "s": "yes"
     },
     "sms.alpha.international-pre-registration.use-case-restrictions": {
-     "t": "",
+     "t": "N/A",
      "s": "na"
     },
     "sms.alpha.domestic-pre-registration.use-case-restrictions": {
@@ -21179,15 +21560,15 @@
      "s": "info"
     },
     "sms.alpha.international-pre-registration.best-practices": {
-     "t": "",
+     "t": "N/A",
      "s": "na"
     },
     "sms.alpha.domestic-pre-registration.best-practices": {
-     "t": "",
+     "t": "N/A",
      "s": "na"
     },
     "sms.alpha.dynamic.best-practices": {
-     "t": "",
+     "t": "N/A",
      "s": "na"
     },
     "sms.numbers.long-code-domestic.operator-network-capability": {
@@ -21211,8 +21592,8 @@
      "s": "yes"
     },
     "sms.numbers.short-code.twilio-supported": {
-     "t": "Supported",
-     "s": "yes"
+     "t": "Not Supported",
+     "s": "no"
     },
     "sms.numbers.long-code-domestic.sender-id-preserved": {
      "t": "---",
@@ -21223,8 +21604,8 @@
      "s": "no"
     },
     "sms.numbers.short-code.sender-id-preserved": {
-     "t": "Yes",
-     "s": "yes"
+     "t": "---",
+     "s": "na"
     },
     "sms.numbers.long-code-domestic.provisioning-time": {
      "t": "N/A",
@@ -21235,8 +21616,8 @@
      "s": "na"
     },
     "sms.numbers.short-code.provisioning-time": {
-     "t": "4-6 weeks",
-     "s": "info"
+     "t": "N/A",
+     "s": "na"
     },
     "sms.numbers.long-code-domestic.ucs-2-support": {
      "t": "N/A",
@@ -21247,8 +21628,8 @@
      "s": "yes"
     },
     "sms.numbers.short-code.ucs-2-support": {
-     "t": "Supported",
-     "s": "yes"
+     "t": "N/A",
+     "s": "na"
     },
     "sms.numbers.long-code-domestic.use-case-restrictions": {
      "t": "N/A",
@@ -22050,7 +22431,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/ie/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/ie/porting",
     "portingFaq": "https://help.twilio.com/articles/360045086314-Ireland-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/ie/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/ie/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -22373,6 +22755,40 @@
       "https://help.twilio.com/articles/37313903785755",
       "https://help.twilio.com/articles/33333263397787"
      ]
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Ireland</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Ireland</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Ireland</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Volume forecast",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "The following details will need to be submitted to the carriers:\n• Your RCS volume forecast and message frequency.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -22674,7 +23090,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/it/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/it/porting",
     "portingFaq": "https://help.twilio.com/articles/360052800694-Italy-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/it/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/it/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -22987,6 +23404,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Italy</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Italy</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Italy</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Standard requirements only",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "None beyond the standard requirements",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -29588,7 +30039,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/mx/mexico--voice-guidelines---twilio",
     "porting": "https://www.twilio.com/en-us/guidelines/mx/porting",
     "portingFaq": "https://help.twilio.com/articles/360052800714-Mexico-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/mx/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/mx/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -29948,6 +30400,40 @@
      "u": [
       "https://help.twilio.com/articles/1260800381110"
      ]
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Mexico</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Mexico</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Mexico</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Local-language content\nMessage schedule\nSeparate sender for this country",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "• Carriers in Mexico require the sender description to be provided in Spanish.\n• You need to provide the following details:\n• Sender Description: A description of the intended use of the RCS sender. For example: “This campaign will send updates on scheduled moves, confirmations, real-time alerts, responses to inquiries, and special offers on moving or storage services.”\n• Messaging Flow: An explanation of the user journey, along with sample messages customers will receive after consenting to the program. The sample messages must align with the campaign use case and include opt-out language.\n• Message Schedule: The planned schedule for sending RCS messages.\nImportant Note: Please keep in mind the requirement regarding the description, as in some cases, senders in Mexico must be created separately to avoid impacting the requirements of other countries.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -30155,8 +30641,8 @@
      "s": "yes"
     },
     "sms.general.twilio-concatenated-message-support": {
-     "t": "No",
-     "s": "no"
+     "t": "Yes, exept for network IDC/Unite",
+     "s": "yes"
     },
     "sms.general.message-length": {
      "t": "-----",
@@ -32135,7 +32621,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/nl/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/nl/porting",
     "portingFaq": "https://help.twilio.com/articles/360045086374-Netherlands-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/nl/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/nl/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -32447,6 +32934,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Netherlands</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Netherlands</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Netherlands</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Attestation letter",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "• An Attestation Letter on your company’s letterhead.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -34176,7 +34697,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/no/norway--voice-guidelines---twilio",
     "porting": "https://www.twilio.com/en-us/guidelines/no/porting",
     "portingFaq": "https://help.twilio.com/articles/1260803319649-Norway-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/no/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/no/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -34488,6 +35010,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Norway</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Norway</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Norway</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Standard requirements only",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "None beyond the standard requirements",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -34620,8 +35176,8 @@
      "s": "no"
     },
     "sms.numbers.long-code-international.operator-network-capability": {
-     "t": "Not Supported",
-     "s": "no"
+     "t": "Supported",
+     "s": "yes"
     },
     "sms.numbers.short-code.operator-network-capability": {
      "t": "Not Supported",
@@ -34644,8 +35200,8 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.sender-id-preserved": {
-     "t": "No",
-     "s": "no"
+     "t": "Yes",
+     "s": "yes"
     },
     "sms.numbers.short-code.sender-id-preserved": {
      "t": "---",
@@ -34680,8 +35236,8 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.use-case-restrictions": {
-     "t": "Oman requires Sender ID pre-registration. Delivery via unregistered Sender IDs will be attempted on a best-effort basis but may not succeed.",
-     "s": "info"
+     "t": "N/A",
+     "s": "na"
     },
     "sms.numbers.short-code.use-case-restrictions": {
      "t": "N/A",
@@ -34692,8 +35248,8 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.best-practices": {
-     "t": "Twilio Suggests using a pre-registered Sender ID to submit SMS messages in Oman",
-     "s": "info"
+     "t": "N/A",
+     "s": "na"
     },
     "sms.numbers.short-code.best-practices": {
      "t": "N/A",
@@ -36466,7 +37022,8 @@
    "urls": {
     "sms": "https://www.twilio.com/en-us/guidelines/pl/sms",
     "voice": "https://www.twilio.com/en-us/guidelines/pl/voice",
-    "rcs": "https://www.twilio.com/en-us/guidelines/pl/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/pl/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -36744,6 +37301,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Poland</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Poland</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Poland</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Standard requirements only",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "None beyond the standard requirements",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -36758,7 +37349,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/pt/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/pt/porting",
     "portingFaq": "https://help.twilio.com/articles/4404399659803-Portugal-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/pt/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/pt/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -37070,6 +37662,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Portugal</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Portugal</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Portugal</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Attestation letter",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "• An Attestation Letter on your company’s letterhead.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -37902,7 +38528,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/ro/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/ro/porting",
     "portingFaq": "https://help.twilio.com/articles/1260806327209-Romania-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/ro/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/ro/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -38226,6 +38853,40 @@
      "u": [
       "https://help.twilio.com/articles/7409840359067"
      ]
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Romania</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Romania</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Romania</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Brand verification letter",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "• A brand verification letter.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers\nNote: Twilio's page says \"our carrier partners in Austria\"",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -40616,7 +41277,8 @@
    "urls": {
     "sms": "https://www.twilio.com/en-us/guidelines/sg/sms",
     "voice": "https://www.twilio.com/en-us/guidelines/sg/voice",
-    "rcs": "https://www.twilio.com/en-us/guidelines/sg/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/sg/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/sg#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -40911,6 +41573,40 @@
      "u": [
       "https://help.twilio.com/articles/15390253628059"
      ]
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0591 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0591</li><li><b>RCS Single outbound:</b> $0.1359</li><li><b>RCS inbound:</b> $0.047</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/sg#rcs-pricing\">Twilio RCS pricing for Singapore</a></p>",
+     "s": "info",
+     "n": 0.0591
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.1359 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0591</li><li><b>RCS Single outbound:</b> $0.1359</li><li><b>RCS inbound:</b> $0.047</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/sg#rcs-pricing\">Twilio RCS pricing for Singapore</a></p>",
+     "s": "info",
+     "n": 0.1359
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.047",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0591</li><li><b>RCS Single outbound:</b> $0.1359</li><li><b>RCS inbound:</b> $0.047</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/sg#rcs-pricing\">Twilio RCS pricing for Singapore</a></p>",
+     "s": "info",
+     "n": 0.047
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Letter of Authorisation\nCompany registration details\nLocal sender ID registration",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "ACRA BizFile\n• PDF copy of your ACRA BizFile generated within the last 3 months.\n• The BizFile must show your Unique Entity Number (UEN).\n• Your company status must be listed as “Live Company.”\nSGNIC Registration Screenshots\n• Whitelist Page: A screenshot showing your Sender ID status as “Live.”\n• Information > Profile Page: A screenshot showing your UEN and Twilio Singapore PTE. LTD listed as the aggregator.\nImportant: The Sender ID name in SGNIC must exactly match the RCS sender name you are requesting. Mismatched names will result in rejection.\nLetter of Authorisation (LOA)\n• Complete the Letter of Authorisation (LOA) form. The LOA must be signed by a person listed in your BizFile.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → Google, carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "Regulatory bodies: The telecom and messaging landscape in Singapore is primarily governed by one major regulatory body, supplemented by key legislation that impacts how both SMS and RCS (Rich Communication Services) function.\nHere are the key regulatory bodies and relevant acts:\n1. Infocomm Media Development Authority (IMDA)\nThe IMDA is the main regulator of the telecommunications and media sectors in Singapore.\n• Role: The IMDA is responsible for enforcing telecom licensing conditions, ensuring fair competition, and overseeing digital inclusion. They are the ultimate authority for any messaging-related compliance, including the implementation of the Singapore SMS Sender ID Registry (SSIR).\n2. Relevant Legislation (Acts)\nWhile the IMDA is the body, two major pieces of legislation dictate content and consent requirements for all mobile messaging:\n• Spam Control Act 2007: This Act regulates the sending of unsolicited commercial electronic messages (spam). It is the basis for the requirement that businesses must obtain explicit consent (opt-in) before sending marketing messages. It also outlines penalties for non-compliance.\n• Personal Data Protection Act (PDPA) 2012: This is Singapore’s main data protection law. It dictates how organizations should collect, use, and disclose personal data, which directly applies to how businesses manage and store user consent for RCS and SMS communications.\nIn short, for RCS and messaging compliance in Singapore, you must ensure your practices meet the standards set by the IMDA under the framework of the Spam Control Act and the PDPA.",
+     "s": "info"
     }
    }
   },
@@ -40922,7 +41618,8 @@
    "mcc": "231",
    "urls": {
     "sms": "https://www.twilio.com/en-us/guidelines/sk/sms",
-    "rcs": "https://www.twilio.com/en-us/guidelines/sk/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/sk/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -41128,6 +41825,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Slovakia</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Slovakia</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Slovakia</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Standard requirements only",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "None beyond the standard requirements",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -42544,7 +43275,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/es/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/es/porting",
     "portingFaq": "https://help.twilio.com/articles/360053581813-Spain-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/es/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/es/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -42793,8 +43525,8 @@
      "s": "na"
     },
     "porting.guidelines.portable-numbers": {
-     "t": "• Geographic (local) numbers (+348, +349)\n• Non-geographic numbers (+34901, +34902)\n• Toll-Free numbers (+34900, +34800)",
-     "h": "<ul><li>Geographic (local) numbers (+348, +349)</li><li>Non-geographic numbers (+34901, +34902)</li><li>Toll-Free numbers (+34900, +34800)</li></ul>",
+     "t": "• Geographic (local) numbers (+348, +349)\n• Non-geographic numbers (+34901, +34902)",
+     "h": "<ul><li>Geographic (local) numbers (+348, +349)</li><li>Non-geographic numbers (+34901, +34902)</li></ul>",
      "s": "info"
     },
     "porting.guidelines.restrictions": {
@@ -42803,13 +43535,13 @@
      "s": "info"
     },
     "porting.guidelines.required-information": {
-     "t": "• Letter of Authorization dated within the last 30 days:\n• Geo and Non-Geo Letter of Authorization (LOA)\n• Toll-Free Letter of Authorization (LOA)\n• Applicable regulatory compliance documentation",
-     "h": "<ul><li>Letter of Authorization&nbsp;dated within the last 30 days:<ul><li><a href=\"https://twilio.zendesk.com/hc/article_attachments/360089192654/Spain_Geo_Non-Geo_LOA.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Geo and Non-Geo Letter of Authorization (LOA)</a></li><li><a href=\"https://www.twilio.com/content/dam/twilio-com/global/en/guidelines/spain-tf-loa--pdf-.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Toll-Free&nbsp;Letter of Authorization (LOA)</a></li></ul> </li><li><a href=\"https://www.twilio.com/guidelines/es/regulatory\" target=\"_blank\" rel=\"noopener noreferrer\">Applicable regulatory compliance documentation</a></li></ul>",
+     "t": "• Letter of Authorization dated within the last 30 days:\n• Geo and Non-Geo Letter of Authorization (LOA)\n• Applicable regulatory compliance documentation",
+     "h": "<ul><li>Letter of Authorization&nbsp;dated within the last 30 days:<ul><li><a href=\"https://twilio.zendesk.com/hc/article_attachments/360089192654/Spain_Geo_Non-Geo_LOA.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Geo and Non-Geo Letter of Authorization (LOA)</a></li></ul> </li><li><a href=\"https://www.twilio.com/guidelines/es/regulatory\" target=\"_blank\" rel=\"noopener noreferrer\">Applicable regulatory compliance documentation</a></li></ul>",
      "s": "info"
     },
     "porting.guidelines.timeframe": {
-     "t": "Once you submit all required documentation/information:\n• For Geographic (local) and Non-geographic up to 2 weeks, depending on the complexity of the port and time required by the current service provider.\n• For Toll-Free numbers up to 4 weeks, depending on the complexity of the port and time required by the current service provider.\nYear-End Holiday Porting Schedule\nPlease note the upcoming holiday completion pause schedules for number porting:\n· International porting (excluding US, Canada & Puerto Rico): Pause from December 19, 2026 – January 4, 2027; completions resume January 5, 2027.\n· US, Canada & Puerto Rico porting: Completions pause only on banking holidays (December 24, December 25, 2026, and January 1, 2027).\nThe Twilio Porting Team will continue accepting and processing new requests throughout this period.",
-     "h": "<p>Once you submit all required documentation/information:</p> <ul><li>For Geographic (local) and&nbsp;Non-geographic up to 2 weeks, depending on the complexity of the port and time required by the current service provider.</li><li>For Toll-Free numbers up to 4 weeks, depending on the complexity of the port and time required by the current service provider.<br> &nbsp;</li></ul> <p><b>Year-End Holiday Porting Schedule</b></p> <p>Please note the upcoming holiday completion pause schedules for number porting:</p> <p>·&nbsp; &nbsp; &nbsp; <b>International porting (excluding US, Canada &amp; Puerto Rico):</b> Pause from December 19, 2026 – January 4, 2027; completions resume January 5, 2027.</p> <p>·&nbsp; &nbsp; &nbsp; <b>US, Canada &amp; Puerto Rico porting:</b> Completions pause only on banking holidays (December 24, December 25, 2026, and January 1, 2027).</p> <p>The Twilio Porting Team will continue accepting and processing new requests throughout this period.</p>",
+     "t": "Once you submit all required documentation/information:\n• For Geographic (local) and Non-geographic up to 2 weeks, depending on the complexity of the port and time required by the current service provider.\nYear-End Holiday Porting Schedule\nPlease note the upcoming holiday completion pause schedules for number porting:\n· International porting (excluding US, Canada & Puerto Rico): Pause from December 19, 2026 – January 4, 2027; completions resume January 5, 2027.\n· US, Canada & Puerto Rico porting: Completions pause only on banking holidays (December 24, December 25, 2026, and January 1, 2027).\nThe Twilio Porting Team will continue accepting and processing new requests throughout this period.",
+     "h": "<p>Once you submit all required documentation/information:</p> <ul><li>For Geographic (local) and&nbsp;Non-geographic up to 2 weeks, depending on the complexity of the port and time required by the current service provider.</li></ul> <p><b>Year-End Holiday Porting Schedule</b></p> <p>Please note the upcoming holiday completion pause schedules for number porting:</p> <p>·&nbsp; &nbsp; &nbsp; <b>International porting (excluding US, Canada &amp; Puerto Rico):</b> Pause from December 19, 2026 – January 4, 2027; completions resume January 5, 2027.</p> <p>·&nbsp; &nbsp; &nbsp; <b>US, Canada &amp; Puerto Rico porting:</b> Completions pause only on banking holidays (December 24, December 25, 2026, and January 1, 2027).</p> <p>The Twilio Porting Team will continue accepting and processing new requests throughout this period.</p>",
      "s": "info"
     },
     "porting.guidelines.regulatory-bodies": {
@@ -42874,6 +43606,40 @@
      "u": [
       "https://help.twilio.com/articles/1260806116729"
      ]
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Spain</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Spain</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Spain</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Brand approval email",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "These requirements must be submitted after the RCS sender has been successfully created via the Twilio console.\nCarriers in Spain require a brand validation email. The email must be sent from an individual corporate account (e.g., john.doe@twilio.com). Generic or shared addresses (e.g., support@twilio.com) will not be accepted.\nAn email template and further instructions will be provided during the onboarding process.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -43572,8 +44338,8 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.operator-network-capability": {
-     "t": "Not Supported",
-     "s": "no"
+     "t": "Supported",
+     "s": "yes"
     },
     "sms.numbers.short-code.operator-network-capability": {
      "t": "---",
@@ -43596,8 +44362,8 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.sender-id-preserved": {
-     "t": "No",
-     "s": "no"
+     "t": "Yes",
+     "s": "yes"
     },
     "sms.numbers.short-code.sender-id-preserved": {
      "t": "N/A",
@@ -43632,8 +44398,8 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.use-case-restrictions": {
-     "t": "Numeric International Sender ID is not supported by the MTN and Sudani One networks in Sudan. Messages submitted with a Numeric Sender ID will not be delivered. Prefer submitting messages only with a registered Alphanumeric Sender ID to this network.",
-     "s": "info"
+     "t": "N/A",
+     "s": "na"
     },
     "sms.numbers.short-code.use-case-restrictions": {
      "t": "N/A",
@@ -43644,8 +44410,8 @@
      "s": "na"
     },
     "sms.numbers.long-code-international.best-practices": {
-     "t": "Twilio suggests using a pre-registered Alphanumeric Sender ID in Sudan.",
-     "s": "info"
+     "t": "N/A",
+     "s": "na"
     },
     "sms.numbers.short-code.best-practices": {
      "t": "N/A",
@@ -44040,7 +44806,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/se/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/se/porting",
     "portingFaq": "https://help.twilio.com/articles/26250803543067-Sweden-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/se/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/se/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -44360,6 +45127,40 @@
      "u": [
       "https://help.twilio.com/articles/4411873684635"
      ]
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0979 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Sweden</a></p>",
+     "s": "info",
+     "n": 0.0979
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.2252 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Sweden</a></p>",
+     "s": "info",
+     "n": 0.2252
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.0979</li><li><b>RCS Single outbound:</b> $0.2252</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/at#rcs-pricing\">Twilio RCS pricing for Sweden</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Standard requirements only",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "None beyond the standard requirements",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "—",
+     "s": "na"
     }
    }
   },
@@ -46855,8 +47656,8 @@
      "s": "info"
     },
     "sms.general.compliance-considerations": {
-     "t": "Sender ID Compliance\nSender ID Registration is required in Turkey. Starting on November 18th, 2026, messages with unregistered Sender IDs to Turkish networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nEffective April 1 2026 companies WITHOUT a local entity in Turkey can no longer send messages with URLs in their content to Turkish numbers.\nBecause Turkish carriers filter traffic with Numeric and unregistered Alphanumeric Sender IDs, be sure to pre-register your Alphanumeric Sender ID to ensure message delivery. Person-to-person (P2P) traffic, as well as content related to gambling, politics, and religion are prohibited.\nFrom February 15, 2021 — and until further notice — submission of promotional traffic to Turkey will be prohibited. Please do not submit such traffic as it may result in your messages and your registered Sender ID being blocked. It may also result in financial penalties.\nMessage delivery to M2M numbers is on best-effort basis only.",
-     "h": "<p><b>Sender ID Compliance</b></p> <p>Sender ID Registration is required in Turkey. Starting on November 18th, 2026, messages with unregistered Sender IDs to Turkish networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.</p> <p>&nbsp;</p> <p><b>Additional Phone Numbers and Sender ID Guidelines</b></p> <p>Effective April 1 2026&nbsp;companies WITHOUT a local entity in Turkey can no longer send messages with URLs in their content to Turkish&nbsp;numbers.<br> &nbsp;<br> Because Turkish carriers filter traffic with Numeric and unregistered Alphanumeric Sender IDs, be sure to pre-register your Alphanumeric Sender ID to ensure message delivery. Person-to-person (P2P) traffic, as well as content related to gambling, politics, and religion are prohibited.</p> <p>From February 15, 2021 — and until further notice — submission of promotional traffic to Turkey will be prohibited. Please do not submit such traffic as it may result in your messages and your registered Sender ID being blocked. It may also result in financial penalties.</p> <p>Message delivery to M2M numbers is on best-effort basis only.</p>",
+     "t": "Sender ID Compliance\nSender ID Registration is required in Turkey. Starting on November 18th, 2026, messages with unregistered Sender IDs to Turkish networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nEffective April 1 2026 companies WITHOUT a local entity in Turkey AND a registered promotional Sender ID can no longer send messages with URLs in their content to Turkish numbers.\nBecause Turkish carriers filter traffic with Numeric and unregistered Alphanumeric Sender IDs, be sure to pre-register your Alphanumeric Sender ID to ensure message delivery. Person-to-person (P2P) traffic, as well as content related to gambling, politics, and religion are prohibited.\nFrom February 15, 2021 — and until further notice — submission of promotional traffic to Turkey will be prohibited. Please do not submit such traffic as it may result in your messages and your registered Sender ID being blocked. It may also result in financial penalties.\nMessage delivery to M2M numbers is on best-effort basis only.",
+     "h": "<p><b>Sender ID Compliance</b></p> <p>Sender ID Registration is required in Turkey. Starting on November 18th, 2026, messages with unregistered Sender IDs to Turkish networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.</p> <p>&nbsp;</p> <p><b>Additional Phone Numbers and Sender ID Guidelines</b></p> <p>Effective April 1 2026 companies WITHOUT a local entity in Turkey AND a registered promotional Sender ID can no longer send messages with URLs in their content to Turkish numbers.<br> &nbsp;<br> Because Turkish carriers filter traffic with Numeric and unregistered Alphanumeric Sender IDs, be sure to pre-register your Alphanumeric Sender ID to ensure message delivery. Person-to-person (P2P) traffic, as well as content related to gambling, politics, and religion are prohibited.</p> <p>From February 15, 2021 — and until further notice — submission of promotional traffic to Turkey will be prohibited. Please do not submit such traffic as it may result in your messages and your registered Sender ID being blocked. It may also result in financial penalties.</p> <p>Message delivery to M2M numbers is on best-effort basis only.</p>",
      "s": "info"
     },
     "sms.alpha.global-pre-registration.operator-network-capability": {
@@ -48467,7 +49268,8 @@
     "voice": "https://www.twilio.com/en-us/guidelines/gb/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/gb/porting",
     "portingFaq": "https://help.twilio.com/articles/226194807-United-Kingdom-Porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/gb/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/gb/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/gb#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -48796,6 +49598,40 @@
      "u": [
       "https://help.twilio.com/articles/23737742623387"
      ]
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.056 · RCS Basic",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.056</li><li><b>RCS Single outbound:</b> $0.1288</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/gb#rcs-pricing\">Twilio RCS pricing for United Kingdom</a></p>",
+     "s": "info",
+     "n": 0.056
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.1288 · RCS Single",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.056</li><li><b>RCS Single outbound:</b> $0.1288</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/gb#rcs-pricing\">Twilio RCS pricing for United Kingdom</a></p>",
+     "s": "info",
+     "n": 0.1288
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0075",
+     "h": "<ul><li><b>RCS Basic outbound:</b> $0.056</li><li><b>RCS Single outbound:</b> $0.1288</li><li><b>RCS inbound:</b> $0.0075</li></ul><p><i>Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Start for free Log in to use RCS</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/gb#rcs-pricing\">Twilio RCS pricing for United Kingdom</a></p>",
+     "s": "info",
+     "n": 0.0075
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Brand approval email\nCompany registration details\nLocal contact number\nVolume forecast\nIdle senders suspended",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "• In Sender display information: Use a contact phone number with the +44 country code, or have no phone number listed at all.\n• Submit a brand approval email (guidance and templates will be provided during onboarding).\n• Provide your expected message frequency and volume.\n• Please provide your company’s legal name, registered address, and Registration Number (BRN or CRN).\n• Some carriers may suspend an RCS sender if no messaging traffic is detected within a 90-day period.",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "Regulatory bodies: Office of Communications (Ofcom).",
+     "s": "info"
     }
    }
   },
@@ -48809,7 +49645,8 @@
     "sms": "https://www.twilio.com/en-us/guidelines/us/sms",
     "voice": "https://www.twilio.com/en-us/guidelines/us/voice",
     "porting": "https://www.twilio.com/en-us/guidelines/us/porting",
-    "rcs": "https://www.twilio.com/en-us/guidelines/us/rcs"
+    "rcs": "https://www.twilio.com/en-us/guidelines/us/rcs",
+    "rcsPricing": "https://www.twilio.com/en-us/sms/pricing/us#rcs-pricing"
    },
    "values": {
     "sms.general.two-way-sms-supported": {
@@ -49162,6 +49999,40 @@
     "rcs.guidelines.supported": {
      "t": "Supported",
      "s": "yes"
+    },
+    "rcs.pricing.outbound-text": {
+     "t": "$0.0083 · RCS Rich",
+     "h": "<ul><li><b>RCS Rich outbound:</b> $0.0083</li><li><b>RCS Rich inbound:</b> $0.0083</li><li><b>RCS Rich Media outbound:</b> $0.022</li><li><b>RCS Rich Media inbound:</b> $0.0165</li></ul><p><i>RCS Rich text messages are charged per segment and RCS Rich Media is charged per message. Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. RCS senders launching on US carriers are subject to carrier onboarding fees. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Learn more.</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/us#rcs-pricing\">Twilio RCS pricing for United States</a></p>",
+     "s": "info",
+     "n": 0.0083
+    },
+    "rcs.pricing.outbound-rich": {
+     "t": "$0.022 · RCS Rich Media",
+     "h": "<ul><li><b>RCS Rich outbound:</b> $0.0083</li><li><b>RCS Rich inbound:</b> $0.0083</li><li><b>RCS Rich Media outbound:</b> $0.022</li><li><b>RCS Rich Media inbound:</b> $0.0165</li></ul><p><i>RCS Rich text messages are charged per segment and RCS Rich Media is charged per message. Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. RCS senders launching on US carriers are subject to carrier onboarding fees. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Learn more.</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/us#rcs-pricing\">Twilio RCS pricing for United States</a></p>",
+     "s": "info",
+     "n": 0.022
+    },
+    "rcs.pricing.inbound": {
+     "t": "$0.0083 · RCS Rich\n$0.0165 · RCS Rich Media",
+     "h": "<ul><li><b>RCS Rich outbound:</b> $0.0083</li><li><b>RCS Rich inbound:</b> $0.0083</li><li><b>RCS Rich Media outbound:</b> $0.022</li><li><b>RCS Rich Media inbound:</b> $0.0165</li></ul><p><i>RCS Rich text messages are charged per segment and RCS Rich Media is charged per message. Learn more about RCS character limits and message classification. Prices may change from time to time without notice and additional carrier fees may apply. See the carrier fees section below for more detail. RCS senders launching on US carriers are subject to carrier onboarding fees. A failed message processing fee of $0.001 per message will be applied only to messages that terminate in a &quot;Failed&quot; status. Learn more.</i></p><p><a href=\"https://www.twilio.com/en-us/sms/pricing/us#rcs-pricing\">Twilio RCS pricing for United States</a></p>",
+     "s": "info",
+     "n": 0.0083
+    },
+    "rcs.summary.key-requirements": {
+     "t": "Third-party brand vetting\nWebsite, ToS & privacy policy\nVolume forecast\nExisting SMS sender or campaign\nCarrier onboarding fees",
+     "s": "info"
+    },
+    "rcs.summary.carrier-requirements": {
+     "t": "1. RCS Sender: Create an RCS sender in the Twilio Console by following the steps here. Carriers verify the sender’s public details, such as display name and logo, to ensure authenticity.\n2. Brand Verification: Brand and asset vetting is performed by a 3rd party, Aegis Mobile. This vetting is done on the brand assets to ensure that the information is correct. We collect all of this information during the onboarding process and will submit this on behalf of the brand.\nAegis will be sending an email to the end brand verifying the brand details that will need to be completed. Until this new part is completed, we are unable to proceed with any carrier onboarding.\n3. Carrier-specific requirements: After you submit the sender, we will collect additional information to onboard your RCS sender(s) with major U.S. carriers\n• Campaign Description\n• Intended use of the RCS sender\n• RCS types you plan to send\n• Sample Opt-In and Opt-Out messages\n• Existing Short Code, Toll Free, or 10DLC Campaign\n• Monthly SMS volume on the existing number or campaign\n• Organic website traffic (monthly)\n• Expected RCS traffic\n4. Compliance: Carriers in the US have indicated that they are seeking Short Code-level standards for onboarding, even though they have not yet established their own onboarding standards for this channel. We expect these standards to be developed in 2026. In the meantime, following the CTIA Short Code Handbook remains the best available industry documentation for Compliance.\nThe sender and the Business vertical must satisfy the CTIA guidelines for Opt-In, Privacy policy, SMS Terms of services.\nOpt In / Message Flow / Call to Action\nWhen sharing the consent flows for RCS, we expect a detailed explanation of how consent is being collected, including any links or screenshots of the opt-in flow that show the exact steps the consumer is taking.\n• For example, if we receive an explanation that consent is being gathered via a paper form but the form itself is not uploaded, we are unable to validate that the form is compliant with carrier standards. In such cases, we would need a hosted image of the documentation.\nWhen reviewing opt-in flows, we will check the following three categories:\n• Consent Level\n• Proper Disclosures\n• Link to Terms & Conditions and Privacy Policy\nIndustry Standards for opt-ins for US Short Codes\nCTIA and the carriers have different requirements for the level of consent that is required for the type of messaging that is being sent. Twilio will work with you directly to ensure that you are gathering the proper level of consent and will guide you through the specific requirements and process.\nPrivacy Policy and Terms of Service\nWhen onboarding, the Privacy Policy and Terms of Service are documents that are reviewed for specific language that the carriers are expecting to see to ensure that the message and data disclosures are properly shared with consumers.\nPrivacy Policy\nIn the Privacy Policy, Twilio looks to ensure that there is some language that is in the Privacy Policy that ensures that the Messaging Consent data is not being shared, sold, or bought. Below is an example of the language the carriers look for.\n“All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.”\nTerms of Service\nIn the Terms of Service there are specific terms that we search for to make sure that the text messaging program is identified.\n• Program Name\n• Program Description\n• Message and data rates may apply disclosure\n• Message Frequency\n• HELP and STOP Instructions\n• Link to the Privacy Policy\n• Disclosure that states \"Carriers are not liable for any delayed or undelivered messages\"\nIndustry standards for US Short Code Terms of Service",
+     "s": "info"
+    },
+    "rcs.summary.approval": {
+     "t": "Twilio review → Aegis, Google, carriers",
+     "s": "info"
+    },
+    "rcs.summary.other": {
+     "t": "Prerequisites: • Fallback SMS Sender: It is recommended to have a live SMS-capable sender, such as a Short Code, Toll-Free or 10DLC, to message devices that are not RCS-capable. Twilio offers built-in fallback.\nRestrictions: Content Restrictions: See the Forbidden Message Categories in the US. The following are the major categories:\n• High-risk financial services\n• Third-party lead generation services and marketing\n• Debt collection or forgiveness\n• “Get rich quick” schemes\n• Illegal substances/articles\n• Prescription drugs\n• Gambling\n• \"S.H.A.F.T.\" use cases and electronic smoking devices\nNote there are currently certain categories that Google does not allow, even though these categories have historically been supported by US carriers. The following use cases fall into this category:\n• Political content\n• Tobacco\n• Alcohol\n• Gambling and games\n• Healthcare related products and services\nPricing: Brand Vetting and Carrier Onboarding Fees: Third-party brand verification (Aegis) will charge an annual fee. US carriers (like T-Mobile) charge a one-time onboarding fee for each new RCS Sender. More details here.\nThe customer must agree before the application can proceed. The fee does not guarantee the final approval and launch.\nRegulatory bodies: Compliance is a critical aspect of business messaging in the US. Several regulatory and industry bodies oversee messaging, and Twilio helps you adhere to their guidelines.\nMultiple entities determine what is or is not permitted on a given RCS sender.\n• Twilio will not approve RCS applications that violate Twilio’s AUP.\n• Customers must adhere to all the Telecom laws such as, Telephone Consumer Protection Act (TCPA) requirements.\n• The CTIA is a carrier trade association that has specific requirements for short-code campaigns; these requirements are detailed in the CTIA Short Code Compliance Handbook. RCS will follow the same standards of compliance for Short Codes.\nEach carrier may approve or reject any use case on their network, even if all requirements are met\nOther options: 10DLCs (10-digit long codes), Toll-Free numbers and Short Codes are the best alternatives for messaging in the US.",
+     "s": "info"
     }
    }
   },
@@ -51083,5 +51954,76 @@
     }
    }
   }
- ]
+ ],
+ "rcsStandard": {
+  "countries": 22,
+  "fields": [
+   {
+    "id": "rcs.guidelines.prerequisites",
+    "label": "Prerequisites",
+    "lines": [
+     "Upgraded Twilio account: Free trial accounts must upgrade to a paid account."
+    ]
+   },
+   {
+    "id": "rcs.guidelines.restrictions",
+    "label": "Restrictions",
+    "lines": [
+     "As an RCS for Business provider, Twilio connects businesses with carriers that manage RCS connectivity. To ensure a trusted ecosystem with high-quality interactions, Twilio enforces partner rules and upholds the highest compliance standards.",
+     "Any use cases that violate Twilio’s Acceptable Use Policy, Messaging Policy, or Google’s Acceptable Use Policy are prohibited on Twilio’s platform, regardless of sender type or destination."
+    ]
+   },
+   {
+    "id": "rcs.guidelines.requirements",
+    "label": "Requirements",
+    "lines": [
+     "General Requirements:",
+     "Opt In Details: Please provide a screenshot or website of the opt-in indicating the user is consenting to receiving messages/communications related to the content being sent by your RCS sender.",
+     "Click here to view a sample screenshot for your reference.",
+     "Video URLs: Provide a video for Google to review your RCS Sender, showing core functionality and functioning opt-out capabilities (Sending of the word \"STOP\"). You can log in to your Twilio account and add a test device for your RCS sender. An invitation will be sent to the device and once approved, you’ll be able to send test messages and create a video showing the interactions including the opt-out capabilities.",
+     "Please see an example here.",
+     "You must include both transactional and promotional messages as Twilio submits all RCS Senders as multi-use to avoid additional approvals when expanding to new use cases. Even if you are not currently sending messages in one of the below categories, we strongly recommend to include a sample message of potential future use cases.",
+     "• Promotional messages example (sales, marketing, and promotional messages):",
+     "Please use \"XYZ20\" to get a 20% discount.",
+     "Please click here to visit our website to get more information about the \"ABC\" product.",
+     "• Transactional message example (notifications, updates, or alerts to share information directly relevant to a customer's existing services or products):",
+     "Your bill is $21.23. Kindly pay before the due date to avoid penalties.",
+     "Your order has been successfully placed. Order ID : #31412312. It will be delivered within 3 business days.",
+     "Carrier Specific Requirements",
+     "These requirements must be submitted after the RCS sender has been successfully created via the Twilio console. The Operations team will coordinate and manage all discussions related to these specific requirements."
+    ]
+   },
+   {
+    "id": "rcs.guidelines.timeframe",
+    "label": "Timeframe",
+    "lines": [
+     "The RCS onboarding process has two main steps, each with its own timeline.",
+     "Step 1: Twilio Internal Review",
+     "After you submit a sender in the Twilio Console, a Twilio RCS onboarding specialist will begin the review process.",
+     "This initial step is designed to confirm that your submission aligns with all carrier and messaging compliance requirements. The specialist will reach out to you with their findings, highlighting any corrections needed and providing guidance on how to fix them.",
+     "The overall timeline for this process is variable and depends entirely on the compliance, requirements of your initial submission and your responsiveness to any requested changes. We can only move to the next stage once the submission is fully compliant.",
+     "Step 2: Carrier Review",
+     "Once your sender application passes Twilio's review, we submit it to our carrier partners in [country] for approval.",
+     "The final launch timeline can vary and may take longer depending on the use case and specific requirements.",
+     "The best way to ensure a faster approval is to submit a fully compliant application, as the process can be delayed if carriers require additional information or clarification.",
+     "Important Note: Please be aware that application timelines may be impacted by carrier network freezes or delays around major holidays."
+    ]
+   },
+   {
+    "id": "rcs.guidelines.next-steps",
+    "label": "Next Steps",
+    "lines": [
+     "Once your RCS sender is live, add it to your Messaging Service and begin sending messages. Learn more here.",
+     "Fallback SMS Sender: It is recommended to have a live Twilio SMS-capable sender to message devices that are not RCS-capable. Twilio offers built-in fallback."
+    ]
+   },
+   {
+    "id": "rcs.guidelines.pricing",
+    "label": "Pricing",
+    "lines": [
+     "Learn more here."
+    ]
+   }
+  ]
+ }
 }

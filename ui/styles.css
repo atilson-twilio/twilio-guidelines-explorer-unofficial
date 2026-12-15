@@ -462,6 +462,28 @@ button:disabled { opacity: 0.6; cursor: progress; }
 .cell-text.links a { display: block; overflow: hidden; text-overflow: ellipsis; }
 .cell-text.links a + a { margin-top: 2px; }
 
+/* ---- RCS: price and tag cells, full-text disclosure, standard requirements ---- */
+.price-list { font-size: 12px; white-space: nowrap; }
+.price-list .price-amount { font-weight: 600; font-size: 13px; font-variant-numeric: tabular-nums; }
+.price-list .price-tier { margin-left: 6px; color: var(--muted); font-size: 11px; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 3px; }
+.tag {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--required-bg);
+  color: var(--required);
+  font-size: 11px;
+  line-height: 16px;
+  white-space: nowrap;
+}
+.tag.none { background: var(--yes-bg); color: var(--yes); }
+.grid td.cell.tags { max-width: 260px; }
+.popover details.source { margin-top: 10px; border-top: 1px solid var(--border); padding-top: 8px; }
+.popover details.source summary { cursor: pointer; color: var(--accent); font-size: 12px; }
+.popover details.source h4 { margin: 8px 0 2px; font-size: 12px; }
+.drawer-body .plain.standard { white-space: pre-line; font-size: 13px; }
+
 @media print {
   .topbar .actions, .stale-banner, .presets, .filters, .compare-bar, .footer .legend { display: none; }
   .table-wrap { overflow: visible; border: none; }

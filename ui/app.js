@@ -207,6 +207,9 @@
     if (col.channel === "porting" || (col.channel === "wr" && col.group === "porting")) links = [...porting, regulatory];
     else if (col.channel === "wr") links = [regulatory];
     else links = [u[col.channel] && { url: u[col.channel], text: `Open Twilio ${CHANNEL_LABEL[col.channel]} guidelines for ${n}` }];
+    // RCS prices and the guideline Pricing row: the country's pricing page first.
+    if (u.rcsPricing && (col.id === "rcs.guidelines.pricing" || (col.channel === "rcs" && col.group === "pricing")))
+      links.unshift({ url: u.rcsPricing, text: `Twilio RCS pricing for ${n}` });
     // Alphanumeric sender ID and short code columns also link the country's Help Center articles.
     if (col.id !== ALPHA_HELP && (col.group === "alpha" || col.group === "senderid")) links.push(...helpLinks(country, ALPHA_HELP, "alphanumeric sender ID registration"));
     if (col.id !== SHORTCODE_HELP && (/^sms\.numbers\.short-code\./.test(col.id) || col.group === "shortcode"))
@@ -223,6 +226,31 @@
       .map((title, i) => (/^https?:\/\//.test(v.u?.[i] || "") ? `<a href="${esc(v.u[i])}" target="_blank" rel="noopener noreferrer">${hl(title, terms)} ↗</a>` : hl(title, terms)))
       .join("") +
     `</div>`;
+
+  /** Price cells (kind "price"): one "$0.0979 · RCS Basic" line per price, the price emphasised. */
+  const priceCell = (v, terms = []) =>
+    `<div class="price-list">` +
+    v.t
+      .split("\n")
+      .map((line) => {
+        const [price, tier] = line.split(" · ");
+        return `<div><span class="price-amount">${hl(price, terms)}</span>${tier ? `<span class="price-tier">${hl(tier, terms)}</span>` : ""}</div>`;
+      })
+      .join("") +
+    `</div>`;
+
+  /** Tag cells (kind "tags"): one chip per line; the column's `none` tag is shown muted. */
+  const tagList = (v) => (v?.t || "").split("\n").filter(Boolean);
+  const tagsCell = (v, col, terms = []) =>
+    `<div class="tag-list">${tagList(v).map((t) => `<span class="tag${t === col.none ? " none" : ""}">${hl(t, terms)}</span>`).join("")}</div>`;
+
+  /** A value as shown in the country panel and compare view. */
+  function valueHtml(col, v) {
+    if (col.kind === "price") return priceCell(v);
+    if (col.kind === "tags") return tagsCell(v, col);
+    if (col.kind === "status" && v.s !== "info" && v.s !== "na") return badgeValue(v);
+    return richValue(v);
+  }
 
   /** Help Center articles for a country, by column id, as info links. */
   const helpLinks = (country, id, what) =>
@@ -440,6 +468,7 @@
       if (id === except) continue;
       const col = COL.get(id);
       if (f.s?.length && !f.s.includes(statusOf(c, col))) return false;
+      if (f.tags?.length && !f.tags.every((t) => tagList(c.values[id]).includes(t))) return false;
       if (f.q && !(c._lc[id] || "").includes(f.q.toLowerCase())) return false;
     }
     return true;
@@ -478,7 +507,11 @@
       if (col.kind === "status" && sa !== sb) return dir * (STATUS[sa].rank - STATUS[sb].rank);
       const ta = a.values[col.id]?.t || "";
       const tb = b.values[col.id]?.t || "";
-      if (col.numeric) return dir * (parseFloat(ta) - parseFloat(tb)) || byName(a, b);
+      if (col.numeric) {
+        const na = a.values[col.id]?.n ?? parseFloat(ta);
+        const nb = b.values[col.id]?.n ?? parseFloat(tb);
+        return dir * (na - nb) || byName(a, b);
+      }
       return (col.kind !== "status" ? dir * ta.localeCompare(tb) : 0) || byName(a, b);
     });
   }
@@ -517,7 +550,8 @@
         `<button type="button" data-preset="${esc(p.id)}" aria-pressed="${p.id === state.preset}" title="${esc(p.description || "")}">${esc(p.label)}</button>`,
     ).join("");
     const p = presetById(state.preset);
-    el.presetDesc.textContent = p ? (p.description || "") + (presetModified() ? "  (modified)" : "") : "";
+    const standard = p?.rcsStandard && DATA.rcsStandard ? ` <a href="#" data-rcs-standard>Standard RCS requirements (all ${DATA.rcsStandard.countries} countries)</a>` : "";
+    el.presetDesc.innerHTML = p ? esc(p.description || "") + standard + (presetModified() ? "  (modified)" : "") : "";
   }
 
   function renderRegions() {
@@ -533,6 +567,7 @@
       const col = COL.get(id);
       const parts = [];
       if (f.s?.length) parts.push(f.s.map((s) => STATUS[s]?.label || s).join(" or "));
+      if (f.tags?.length) parts.push(f.tags.join(" and "));
       if (f.q) parts.push(`contains “${f.q}”`);
       return `<button type="button" class="chip" data-clear-filter="${esc(id)}" title="Remove filter">${esc(col.label)}${col.sub ? ` (${esc(col.sub)})` : ""}: ${esc(parts.join(", "))} ✕</button>`;
     });
@@ -576,7 +611,7 @@
       viewCols
         .map((col, i) => {
           const f = state.filters[col.id];
-          const on = f && (f.s?.length || f.q);
+          const on = f && (f.s?.length || f.tags?.length || f.q);
           return (
             `<th class="col ${col.kind}${on ? " filtered" : ""}" data-c="${i}" data-sort="${esc(col.id)}" tabindex="0" title="${esc(col.description || fullLabel(col))}">` +
             `${col.sub ? `<span class="sub">${esc(col.sub)}</span>` : ""}${esc(col.label)}${sortMark(col.id)}` +
@@ -612,6 +647,8 @@
               return `<td ${attrs}><span class="badge ${v.s}" title="${esc(lines[0])}">${hl(lines[0], terms)}</span>${src}${recent}${more}</td>`;
             }
             if (col.kind === "link") return `<td ${attrs}>${linkCell(v, terms)}</td>`;
+            if (col.kind === "price") return `<td ${attrs}>${priceCell(v, terms)}</td>`;
+            if (col.kind === "tags") return `<td ${attrs}>${tagsCell(v, col, terms)}</td>`;
             return `<td ${attrs}><div class="cell-text">${hl(v.t, terms)}</div></td>`;
           })
           .join("");
@@ -689,11 +726,20 @@
         (otherV ? richValue(otherV) : `<p class="na">${esc(noDataText(c, other))}</p>`) +
         "</div>"
       : "";
+    // Derived columns (RCS summary): Twilio's full text for the columns they were built from.
+    const sources = (col.from || []).map((id) => COL.get(id)).filter((src) => src && c.values[src.id] && c.values[src.id].s !== "na");
+    const full = sources.length
+      ? `<details class="source"><summary>Twilio's full text: ${esc(sources.map((s) => s.label).join(", "))}</summary>` +
+        sources.map((s) => `${sources.length > 1 ? `<h4>${esc(s.label)}</h4>` : ""}${richValue(c.values[s.id])}`).join("") +
+        `</details>` +
+        (DATA.rcsStandard && col.channel === "rcs" ? `<p class="desc"><a href="#" data-rcs-standard>Standard RCS requirements left out of this summary</a></p>` : "")
+      : "";
     openPopover(
       td,
       `<h3>${esc(c.name)} · ${esc(col.label)}${col.sub ? ` (${esc(col.sub)})` : ""}</h3>` +
         `<p class="desc">${esc(groupTitle(col))}${col.description ? ` — ${esc(col.description)}` : ""}</p>` +
-        (v ? richValue(v) : `<p class="na">${esc(noDataText(c, col))}</p>`) +
+        (!v ? `<p class="na">${esc(noDataText(c, col))}</p>` : col.kind === "tags" ? tagsCell(v, col) : richValue(v)) +
+        full +
         pair +
         (isWr && WR ? `<p class="desc">From the Weather Report sheet exported ${esc(fmtDate(WR.exportedAt))}.</p>` : "") +
         (prev ? `<div class="was"><b>Changed in update of ${esc(fmtDate(prev.date))}.</b> Previously:\n${esc(prev.before || "(blank)")}</div>` : "") +
@@ -712,11 +758,25 @@
       const s = statusOf(c, col);
       counts[s] = (counts[s] || 0) + 1;
     }
-    const statuses = Object.keys(STATUS).filter((s) => counts[s] || f.s?.includes(s));
+    // Tag columns filter by tag (countries having every ticked tag) instead of by status.
+    const tagCounts = new Map();
+    if (col.kind === "tags") {
+      for (const c of COUNTRIES) for (const t of tagList(c.values[col.id])) tagCounts.set(t, 0);
+      for (const c of base) for (const t of tagList(c.values[col.id])) tagCounts.set(t, tagCounts.get(t) + 1);
+    }
+    const tags = [...tagCounts.keys()].sort((a, b) => (a === col.none) - (b === col.none) || tagCounts.get(b) - tagCounts.get(a) || a.localeCompare(b));
+    const statuses = col.kind === "tags" ? [] : Object.keys(STATUS).filter((s) => counts[s] || f.s?.includes(s));
     openPopover(
       th,
       `<h3>Filter: ${esc(col.label)}${col.sub ? ` (${esc(col.sub)})` : ""}</h3>` +
         `<p class="desc">${esc(col.description || groupTitle(col))}</p>` +
+        tags
+          .map(
+            (t) =>
+              `<label><input type="checkbox" data-ft="${esc(t)}" ${f.tags?.includes(t) ? "checked" : ""} />` +
+              `<span class="tag${t === col.none ? " none" : ""}">${esc(t)}</span><span class="n">${tagCounts.get(t)}</span></label>`,
+          )
+          .join("") +
         statuses
           .map(
             (s) =>
@@ -735,8 +795,9 @@
   function updateFilterFromPopover() {
     const id = el.popover.dataset.col;
     const s = [...el.popover.querySelectorAll("[data-fs]:checked")].map((i) => i.dataset.fs);
+    const tags = [...el.popover.querySelectorAll("[data-ft]:checked")].map((i) => i.dataset.ft);
     const q = el.popover.querySelector("[data-fq]").value.trim();
-    if (s.length || q) state.filters[id] = { ...(s.length ? { s } : {}), ...(q ? { q } : {}) };
+    if (s.length || tags.length || q) state.filters[id] = { ...(s.length ? { s } : {}), ...(tags.length ? { tags } : {}), ...(q ? { q } : {}) };
     else delete state.filters[id];
     renderActiveFilters();
     renderPresets();
@@ -790,7 +851,7 @@
       if (whole) {
         const v = c.values[whole.id];
         const cls = c.conflicts?.includes(whole.id) ? ' class="conflict"' : "";
-        const value = whole.kind === "status" && v.s !== "info" && v.s !== "na" ? badgeValue(v) : richValue(v);
+        const value = valueHtml(whole, v);
         html += `<tr><th title="${esc(whole.description)}">${esc(label)}</th><td colspan="${Math.max(1, subs.length)}"${cls}>${value}</td></tr>`;
         continue;
       }
@@ -802,7 +863,7 @@
             const v = col && c.values[col.id];
             if (!v) return "<td></td>";
             const cls = c.conflicts?.includes(col.id) ? ' class="conflict"' : "";
-            return `<td${cls}>${col.kind === "status" && v.s !== "info" && v.s !== "na" ? badgeValue(v) : richValue(v)}</td>`;
+            return `<td${cls}>${valueHtml(col, v)}</td>`;
           })
           .join("") +
         "</tr>";
@@ -826,6 +887,7 @@
             : `<span class="na">No ${CHANNEL_LABEL[ch]} guidelines published</span>`,
         )
         .join("") +
+      (c.urls.rcsPricing ? `<a href="${esc(c.urls.rcsPricing)}" target="_blank" rel="noopener noreferrer">Twilio RCS pricing ↗</a>` : "") +
       (c.urls.portingFaq ? `<a href="${esc(c.urls.portingFaq)}" target="_blank" rel="noopener noreferrer">Porting FAQ ↗</a>` : "") +
       (c.values[ALPHA_HELP]?.u || []).map((url) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Alphanumeric sender ID registration ↗</a>`).join("") +
       (c.values[SHORTCODE_HELP]?.u || []).map((url) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Short code best practices ↗</a>`).join("") +
@@ -839,6 +901,18 @@
         .map((g) => groupMatrix(c, g))
         .join("");
     openDrawer(`${flag(c.iso)} ${c.name}`, body);
+  }
+
+  /** The RCS guideline text shared by most countries, which the RCS summary columns leave out. */
+  function showRcsStandard() {
+    const S = DATA.rcsStandard;
+    if (!S) return;
+    const body =
+      `<p class="na">These lines appear on the RCS guideline pages of at least a third of the ${S.countries} countries with RCS guidelines ` +
+      `(some pages word them slightly differently). The RCS summary columns leave them out so each row shows only what differs; ` +
+      `the original Prerequisites, Restrictions, Requirements, Timeframe, Pricing and Next steps columns keep Twilio's full text.</p>` +
+      S.fields.map((f) => `<h3>${esc(f.label)}</h3><div class="plain standard">${esc(f.lines.join("\n"))}</div>`).join("");
+    openDrawer("Standard RCS requirements", body);
   }
 
   function showCompare(onlyDiff = false, onlyVisible = false) {
@@ -859,8 +933,7 @@
               const v = c.values[col.id];
               if (!v) return `<td><span class="na">${esc(noDataText(c, col))}</span></td>`;
               const cls = c.conflicts?.includes(col.id) ? ' class="conflict"' : "";
-              if (col.kind === "status" && v.s !== "na" && v.s !== "info") return `<td${cls}>${badgeValue(v)}</td>`;
-              return `<td${cls}>${richValue(v)}</td>`;
+              return `<td${cls}>${valueHtml(col, v)}</td>`;
             })
             .join("") +
           "</tr>";
@@ -1097,6 +1170,13 @@
     writeHash();
   });
 
+  // "Standard RCS requirements" links (view description, cell popovers).
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("[data-rcs-standard]")) return;
+    e.preventDefault();
+    showRcsStandard();
+  });
+
   el.popover.addEventListener("click", (e) => {
     const country = e.target.closest("[data-country]");
     if (country) {
@@ -1105,13 +1185,13 @@
       return;
     }
     if (e.target.closest("[data-fclear]")) {
-      el.popover.querySelectorAll("[data-fs]").forEach((i) => (i.checked = false));
+      el.popover.querySelectorAll("[data-fs], [data-ft]").forEach((i) => (i.checked = false));
       el.popover.querySelector("[data-fq]").value = "";
       updateFilterFromPopover();
       closePopover();
     } else if (e.target.closest("[data-fdone]")) closePopover();
   });
-  el.popover.addEventListener("change", (e) => e.target.matches("[data-fs]") && updateFilterFromPopover());
+  el.popover.addEventListener("change", (e) => e.target.matches("[data-fs], [data-ft]") && updateFilterFromPopover());
   el.popover.addEventListener("input", debounce((e) => e.target.matches("[data-fq]") && updateFilterFromPopover(), 200));
   el.popover.addEventListener("keydown", (e) => e.key === "Enter" && e.target.matches("[data-fq]") && closePopover());
 

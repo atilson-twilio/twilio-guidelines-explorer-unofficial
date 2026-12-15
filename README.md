@@ -36,8 +36,19 @@ built in (see the scrape date at the top of the page).
 - **Help Center articles**: the *Alphanumeric sender ID* and *Short codes* views include a link column to the
   country's Twilio Help Center article: alphanumeric sender ID registration (documents required) and short code
   best practices. The same links appear in those columns' "more info" links and in the country panel.
-- **RCS**: the *RCS* view shows Twilio's RCS guidelines (22 countries) in full. *Overview* has an *RCS supported*
-  column: supported when Twilio publishes RCS guidelines for the country, which is how Twilio lists where it offers RCS.
+- **RCS**: the *RCS* view covers the 22 countries with Twilio RCS guidelines. It shows:
+  - **List prices** (USD) from each country's Twilio pricing page: *Outbound text* (RCS Basic, or RCS Rich in the
+    US and Canada, charged per segment), *Outbound rich* (RCS Single, or RCS Rich Media) and *Inbound*.
+  - **Only what differs between countries.** Most of the RCS guideline text is the same everywhere. A link above the
+    table opens that **standard text** once. The rows show *Key requirements* (tags such as *Attestation letter* or
+    *Brand approval email*), *Carrier-specific requirements*, the *Approval path* after Twilio's review, and
+    *Other differences*.
+  - **Tag filter:** filter *Key requirements* by tag, e.g. every country that needs a brand verification letter.
+
+  Tags and summaries are derived from Twilio's wording, so they are a reading aid only. Click a cell for Twilio's
+  full text. The original columns (Prerequisites, Restrictions, Timeframe…) are still available under **Columns**.
+  *Overview* has an *RCS supported* column: supported when Twilio publishes RCS guidelines for the country, which is
+  how Twilio lists where it offers RCS.
 - **Porting**: *Porting requirements* shows Twilio's porting guidelines (28 countries) in full. For porting cells,
   the "more info" links go to the porting guideline page, then the country's porting FAQ on help.twilio.com
   (found automatically from the porting page).
@@ -106,6 +117,20 @@ section, with no browser. Articles are picked by title (e.g. *…Register Your A
 automatically. A title the scraper can't match to a country is printed; add its spelling to `TITLE_ALIASES` in
 [scraper/help.js](scraper/help.js). If the Help Center can't be reached, the previous links are kept.
 
+### RCS pricing and summaries
+
+For each RCS country the scrape also fetches its SMS pricing page (`twilio.com/en-us/sms/pricing/<iso>`). The
+*RCS pricing* table is in the page's static HTML ([scraper/rcs.js](scraper/rcs.js)), so this adds one request
+per RCS country. If the pricing pages can't be reached, the previous prices are kept. Price changes appear under
+**Changes** like any other value.
+
+The summaries need no requests. A guideline line is *standard* when it appears on at least a third of the RCS
+pages. Lines are compared after evening out quotes, hyphens and the country's own name, and near-identical
+rewordings also count as standard. What remains is country-specific. Document tags are keyword patterns
+(`TAGS` in [scraper/rcs.js](scraper/rcs.js)); add one there when Twilio starts asking for something new. The
+derived `rcs.summary.*` columns are left out of the changelog, which already records the changes to the text
+they're built from.
+
 ### Scrape options
 
 Options: `npm run scrape -- --only GB,US` makes a quick test run that writes nothing. `--force` overrides the
@@ -133,6 +158,8 @@ scraper/
   raw.js        fetches the SMS, Voice, RCS and Porting index pages, then every country page (4 at a time, with retries)
   parse.js      turns each page's tables into { section, column, row, text, html } fields
   normalize.js  merges SMS + Voice + Porting per country (and finds each porting FAQ link), standardises names, classifies each value's status, diffs runs
+  help.js       adds the Help Center article link columns
+  rcs.js        adds RCS list prices (per-country pricing pages) and the RCS summary columns (standard vs country-specific text)
   weather.js    reads the Weather Report CSVs, adds wr.* columns and cross-checks them against the guidelines
   output.js     writes the files below and records changes
   scrape.js     entry point for `npm run scrape`
