@@ -1,62 +1,8 @@
 [
  {
-  "date": "2026-12-11T17:28:22.178Z",
-  "previous": "2026-11-30T19:53:34.717Z",
+  "date": "2026-12-15T00:31:52.601Z",
+  "previous": "2026-12-07T19:49:43.347Z",
   "changes": [
-   {
-    "iso": "AM",
-    "column": "sms.general.compliance-considerations",
-    "before": "Sender ID Compliance\nSender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries.",
-    "after": "Sender ID Compliance\nSender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries."
-   },
-   {
-    "iso": "AM",
-    "column": "sms.alpha.global-pre-registration.operator-network-capability",
-    "before": "Required for Telecom (Beeline) and Viva Cell MTS",
-    "after": "Required for Telecom Armenia (Beeline) and Viva Cell MTS"
-   },
-   {
-    "iso": "AM",
-    "column": "sms.alpha.dynamic.operator-network-capability",
-    "before": "Not Supported for Telecom (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
-    "after": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks"
-   },
-   {
-    "iso": "AM",
-    "column": "sms.alpha.dynamic.twilio-supported",
-    "before": "Supported\nLearn more",
-    "after": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks\nLearn more"
-   },
-   {
-    "iso": "AM",
-    "column": "sms.alpha.global-pre-registration.best-practices",
-    "before": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
-    "after": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID."
-   },
-   {
-    "iso": "AM",
-    "column": "sms.alpha.dynamic.best-practices",
-    "before": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
-    "after": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID."
-   },
-   {
-    "iso": "AM",
-    "column": "sms.numbers.long-code-international.operator-network-capability",
-    "before": "Not Supported Telecom (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
-    "after": "Not Supported Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks"
-   },
-   {
-    "iso": "AM",
-    "column": "sms.numbers.long-code-international.twilio-supported",
-    "before": "Supported",
-    "after": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks"
-   },
-   {
-    "iso": "AM",
-    "column": "sms.numbers.long-code-international.best-practices",
-    "before": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
-    "after": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID."
-   },
    {
     "iso": "GN",
     "column": "sms.general.twilio-concatenated-message-support",
@@ -204,7 +150,85 @@
   ]
  },
  {
-  "date": "2026-11-30T19:53:34.984Z",
+  "date": "2026-12-07T19:49:44.844Z",
+  "previous": "2026-11-30T19:27:04.896Z",
+  "changes": [
+   {
+    "iso": "AM",
+    "column": "sms.general.compliance-considerations",
+    "before": "Sender ID Compliance\nSender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries.",
+    "after": "Sender ID Compliance\nSender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries."
+   },
+   {
+    "iso": "AM",
+    "column": "sms.alpha.global-pre-registration.operator-network-capability",
+    "before": "Required for Telecom (Beeline) and Viva Cell MTS",
+    "after": "Required for Telecom Armenia (Beeline) and Viva Cell MTS"
+   },
+   {
+    "iso": "AM",
+    "column": "sms.alpha.dynamic.operator-network-capability",
+    "before": "Not Supported for Telecom (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
+    "after": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks"
+   },
+   {
+    "iso": "AM",
+    "column": "sms.alpha.dynamic.twilio-supported",
+    "before": "Supported\nLearn more",
+    "after": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks\nLearn more"
+   },
+   {
+    "iso": "AM",
+    "column": "sms.alpha.global-pre-registration.best-practices",
+    "before": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
+    "after": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID."
+   },
+   {
+    "iso": "AM",
+    "column": "sms.alpha.dynamic.best-practices",
+    "before": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
+    "after": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID."
+   },
+   {
+    "iso": "AM",
+    "column": "sms.numbers.long-code-international.operator-network-capability",
+    "before": "Not Supported Telecom (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks",
+    "after": "Not Supported Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks"
+   },
+   {
+    "iso": "AM",
+    "column": "sms.numbers.long-code-international.twilio-supported",
+    "before": "Supported",
+    "after": "Not Supported for Telecom Armenia (Beeline) and Viva Cell MTS\nSupported for the rest of the Armenia networks"
+   },
+   {
+    "iso": "AM",
+    "column": "sms.numbers.long-code-international.best-practices",
+    "before": "Sender ID Registration is required in Armenia for Telecom (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.",
+    "after": "Sender ID Registration is required in Armenia for Telecom Armenia (Beeline) and Viva Cell MTS networks. Starting on December 3, 2026, messages with unregistered Sender IDs to these networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID."
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30T19:27:06.459Z",
+  "previous": "2026-11-23T18:23:04.769Z",
+  "changes": [
+   {
+    "iso": "BR",
+    "column": "sms.general.compliance-considerations",
+    "before": "The Superior Electoral Court (Tribunal Superior Electoral - TSE) established that certain messages containing political-electoral propaganda are not permitted. This measure is in effect, and Twilio follows all applicable laws and regulations.\nAs a best practice when sending SMS to smaller or regional operators, such as Surf Telecom in Brazil, we recommend avoiding the use of special GSM-7 characters. These networks may have limited character set support, which can result in characters being removed, replaced, or messages being encoded differently to ensure delivery.\nOi does not support delivery report. Several major carriers in Brazil substitute accented characters for ASCII equivalents. Oi, NEXTEL, and CTBC (Algar) do not support unicode. Sending marketing messages outside the hours of 09:00 and 22:00 local time and all day on Sunday is prohibited. Be aware that Brazil spans three time zones. Messages promoting contests or telecommunication services are prohibited. Sending adult content, controlled substance, and cannabis related content are also strictly prohibited.\nMessage delivery to M2M numbers is on best effort basis only.\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end user before sending any communication to them, particular for marketing or other non-essential communications.\n• Only communicate during an end user's daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end user's local language.\n• Do not contact end users on do-not-call or do-not-disturb registries.",
+    "after": "The Superior Electoral Court (Tribunal Superior Electoral - TSE) established that certain messages containing political-electoral propaganda are not permitted. This measure is in effect, and Twilio follows all applicable laws and regulations.\nAs a best practice when sending SMS to smaller or regional operators, such as Surf Telecom in Brazil, we recommend avoiding the use of special GSM-7 characters. These networks may have limited character set support, which can result in characters being removed, replaced, or messages being encoded differently to ensure delivery.\nOi does not support delivery report. Several major carriers in Brazil substitute accented characters for ASCII equivalents. Oi, NEXTEL, and CTBC (Algar) do not support unicode. Sending marketing messages outside the hours of 09:00 and 22:00 local time and all day on Sunday is prohibited. Be aware that Brazil spans three time zones. Messages promoting contests or telecommunication services are prohibited. Sending adult content, controlled substance, and cannabis related content are also strictly prohibited.\nMessages related to betting, online casino games, or their advertising are prohibited in Brazil, including promotional, transactional, and one-time passcode (OTP) traffic.\nMessage delivery to M2M numbers is on best effort basis only.\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end user before sending any communication to them, particular for marketing or other non-essential communications.\n• Only communicate during an end user's daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end user's local language.\n• Do not contact end users on do-not-call or do-not-disturb registries."
+   },
+   {
+    "iso": "TR",
+    "column": "sms.general.compliance-considerations",
+    "before": "Sender ID Compliance\nSender ID Registration is required in Turkey. Starting on November 18th, 2026, messages with unregistered Sender IDs to Turkish networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nEffective April 1 2026 companies WITHOUT a local entity in Turkey can no longer send messages with URLs in their content to Turkish numbers.\nBecause Turkish carriers filter traffic with Numeric and unregistered Alphanumeric Sender IDs, be sure to pre-register your Alphanumeric Sender ID to ensure message delivery. Person-to-person (P2P) traffic, as well as content related to gambling, politics, and religion are prohibited.\nFrom February 15, 2021 — and until further notice — submission of promotional traffic to Turkey will be prohibited. Please do not submit such traffic as it may result in your messages and your registered Sender ID being blocked. It may also result in financial penalties.\nMessage delivery to M2M numbers is on best-effort basis only.",
+    "after": "Sender ID Compliance\nSender ID Registration is required in Turkey. Starting on November 18th, 2026, messages with unregistered Sender IDs to Turkish networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nEffective April 1 2026 companies WITHOUT a local entity in Turkey AND a registered promotional Sender ID can no longer send messages with URLs in their content to Turkish numbers.\nBecause Turkish carriers filter traffic with Numeric and unregistered Alphanumeric Sender IDs, be sure to pre-register your Alphanumeric Sender ID to ensure message delivery. Person-to-person (P2P) traffic, as well as content related to gambling, politics, and religion are prohibited.\nFrom February 15, 2021 — and until further notice — submission of promotional traffic to Turkey will be prohibited. Please do not submit such traffic as it may result in your messages and your registered Sender ID being blocked. It may also result in financial penalties.\nMessage delivery to M2M numbers is on best-effort basis only."
+   }
+  ]
+ },
+ {
+  "date": "2026-11-23T18:23:05.016Z",
   "previous": "2026-11-18T16:38:15.964Z",
   "changes": [
    {
@@ -238,12 +262,6 @@
     "after": ""
    },
    {
-    "iso": "BR",
-    "column": "sms.general.compliance-considerations",
-    "before": "The Superior Electoral Court (Tribunal Superior Electoral - TSE) established that certain messages containing political-electoral propaganda are not permitted. This measure is in effect, and Twilio follows all applicable laws and regulations.\nAs a best practice when sending SMS to smaller or regional operators, such as Surf Telecom in Brazil, we recommend avoiding the use of special GSM-7 characters. These networks may have limited character set support, which can result in characters being removed, replaced, or messages being encoded differently to ensure delivery.\nOi does not support delivery report. Several major carriers in Brazil substitute accented characters for ASCII equivalents. Oi, NEXTEL, and CTBC (Algar) do not support unicode. Sending marketing messages outside the hours of 09:00 and 22:00 local time and all day on Sunday is prohibited. Be aware that Brazil spans three time zones. Messages promoting contests or telecommunication services are prohibited. Sending adult content, controlled substance, and cannabis related content are also strictly prohibited.\nMessage delivery to M2M numbers is on best effort basis only.\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end user before sending any communication to them, particular for marketing or other non-essential communications.\n• Only communicate during an end user's daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end user's local language.\n• Do not contact end users on do-not-call or do-not-disturb registries.",
-    "after": "The Superior Electoral Court (Tribunal Superior Electoral - TSE) established that certain messages containing political-electoral propaganda are not permitted. This measure is in effect, and Twilio follows all applicable laws and regulations.\nAs a best practice when sending SMS to smaller or regional operators, such as Surf Telecom in Brazil, we recommend avoiding the use of special GSM-7 characters. These networks may have limited character set support, which can result in characters being removed, replaced, or messages being encoded differently to ensure delivery.\nOi does not support delivery report. Several major carriers in Brazil substitute accented characters for ASCII equivalents. Oi, NEXTEL, and CTBC (Algar) do not support unicode. Sending marketing messages outside the hours of 09:00 and 22:00 local time and all day on Sunday is prohibited. Be aware that Brazil spans three time zones. Messages promoting contests or telecommunication services are prohibited. Sending adult content, controlled substance, and cannabis related content are also strictly prohibited.\nMessages related to betting, online casino games, or their advertising are prohibited in Brazil, including promotional, transactional, and one-time passcode (OTP) traffic.\nMessage delivery to M2M numbers is on best effort basis only.\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end user before sending any communication to them, particular for marketing or other non-essential communications.\n• Only communicate during an end user's daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end user's local language.\n• Do not contact end users on do-not-call or do-not-disturb registries."
-   },
-   {
     "iso": "ES",
     "column": "porting.guidelines.portable-numbers",
     "before": "• Geographic (local) numbers (+348, +349)\n• Non-geographic numbers (+34901, +34902)\n• Toll-Free numbers (+34900, +34800)",
@@ -260,12 +278,6 @@
     "column": "porting.guidelines.timeframe",
     "before": "Once you submit all required documentation/information:\n• For Geographic (local) and Non-geographic up to 2 weeks, depending on the complexity of the port and time required by the current service provider.\n• For Toll-Free numbers up to 4 weeks, depending on the complexity of the port and time required by the current service provider.\nYear-End Holiday Porting Schedule\nPlease note the upcoming holiday completion pause schedules for number porting:\n· International porting (excluding US, Canada & Puerto Rico): Pause from December 19, 2026 – January 4, 2027; completions resume January 5, 2027.\n· US, Canada & Puerto Rico porting: Completions pause only on banking holidays (December 24, December 25, 2026, and January 1, 2027).\nThe Twilio Porting Team will continue accepting and processing new requests throughout this period.",
     "after": "Once you submit all required documentation/information:\n• For Geographic (local) and Non-geographic up to 2 weeks, depending on the complexity of the port and time required by the current service provider.\nYear-End Holiday Porting Schedule\nPlease note the upcoming holiday completion pause schedules for number porting:\n· International porting (excluding US, Canada & Puerto Rico): Pause from December 19, 2026 – January 4, 2027; completions resume January 5, 2027.\n· US, Canada & Puerto Rico porting: Completions pause only on banking holidays (December 24, December 25, 2026, and January 1, 2027).\nThe Twilio Porting Team will continue accepting and processing new requests throughout this period."
-   },
-   {
-    "iso": "TR",
-    "column": "sms.general.compliance-considerations",
-    "before": "Sender ID Compliance\nSender ID Registration is required in Turkey. Starting on November 18th, 2026, messages with unregistered Sender IDs to Turkish networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nEffective April 1 2026 companies WITHOUT a local entity in Turkey can no longer send messages with URLs in their content to Turkish numbers.\nBecause Turkish carriers filter traffic with Numeric and unregistered Alphanumeric Sender IDs, be sure to pre-register your Alphanumeric Sender ID to ensure message delivery. Person-to-person (P2P) traffic, as well as content related to gambling, politics, and religion are prohibited.\nFrom February 15, 2021 — and until further notice — submission of promotional traffic to Turkey will be prohibited. Please do not submit such traffic as it may result in your messages and your registered Sender ID being blocked. It may also result in financial penalties.\nMessage delivery to M2M numbers is on best-effort basis only.",
-    "after": "Sender ID Compliance\nSender ID Registration is required in Turkey. Starting on November 18th, 2026, messages with unregistered Sender IDs to Turkish networks will be blocked. To continue sending messages, you must use a registered Alphanumeric Sender ID.\nAdditional Phone Numbers and Sender ID Guidelines\nEffective April 1 2026 companies WITHOUT a local entity in Turkey AND a registered promotional Sender ID can no longer send messages with URLs in their content to Turkish numbers.\nBecause Turkish carriers filter traffic with Numeric and unregistered Alphanumeric Sender IDs, be sure to pre-register your Alphanumeric Sender ID to ensure message delivery. Person-to-person (P2P) traffic, as well as content related to gambling, politics, and religion are prohibited.\nFrom February 15, 2021 — and until further notice — submission of promotional traffic to Turkey will be prohibited. Please do not submit such traffic as it may result in your messages and your registered Sender ID being blocked. It may also result in financial penalties.\nMessage delivery to M2M numbers is on best-effort basis only."
    }
   ]
  },
