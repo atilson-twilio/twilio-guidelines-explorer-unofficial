@@ -10,6 +10,7 @@ import { scrapeRaw, INDEX_URLS } from "./raw.js";
 import { normalize } from "./normalize.js";
 import { PUBLIC, LOCAL, WEATHER_DIR, readJson, writeFile, writeOutputs, removeLocalOutputs } from "./output.js";
 import { fetchHelpArticles, addHelpArticles, carryOverHelpArticles } from "./help.js";
+import { fetchRcsPricing, addRcsPricing, carryOverRcsPricing, addRcsSummary } from "./rcs.js";
 import { loadWeatherReport, mergeWeather, stripWeather, reportWeather } from "./weather.js";
 
 function parseArgs(argv) {
@@ -72,6 +73,21 @@ async function main() {
   } catch (err) {
     console.warn(`  ! Help Center articles not updated (${err.message})${carryOverHelpArticles(prev, next) ? "; kept the previous links" : ""}.`);
   }
+
+  // RCS list prices from each RCS country's pricing page. Not fatal either: keep the previous prices.
+  try {
+    if (!raw.rcsPricing) {
+      if (args.fromRaw) throw new Error("not in the --from-raw file");
+      const { pricing, errors } = await fetchRcsPricing(next);
+      for (const e of errors) console.warn(`  ! RCS pricing ${e}`);
+      raw.rcsPricing = pricing;
+    }
+    console.log(`RCS pricing: ${addRcsPricing(next, raw.rcsPricing)} countries`);
+  } catch (err) {
+    console.warn(`  ! RCS pricing not updated (${err.message})${carryOverRcsPricing(prev, next) ? "; kept the previous prices" : ""}.`);
+  }
+  // Standard vs country-specific RCS text, document tags and approval path (no requests).
+  addRcsSummary(next);
 
   if (args.saveRaw) writeFile(args.saveRaw, JSON.stringify(raw));
 

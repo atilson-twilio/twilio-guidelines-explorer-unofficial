@@ -1,5 +1,155 @@
 [
  {
+  "date": "2026-12-15T00:31:52.601Z",
+  "previous": "2026-12-07T19:49:43.347Z",
+  "changes": [
+   {
+    "iso": "GN",
+    "column": "sms.general.twilio-concatenated-message-support",
+    "before": "No",
+    "after": "Yes"
+   },
+   {
+    "iso": "GN",
+    "column": "sms.numbers.long-code-international.operator-network-capability",
+    "before": "Not Supported",
+    "after": "Not supported for MTN and Sotelgui network\nSupported for rest other networks."
+   },
+   {
+    "iso": "GN",
+    "column": "sms.numbers.long-code-international.twilio-supported",
+    "before": "Supported",
+    "after": "Not supported for MTN and Sotelgui network\nSupported for rest other networks."
+   },
+   {
+    "iso": "GN",
+    "column": "sms.numbers.long-code-international.use-case-restrictions",
+    "before": "Numeric International sender ID is not supported to the MTN network in Guinea. Messages submitted with numeric would result in delivery failure. Send only with alphanumeric sender ID to this network.",
+    "after": "Numeric International sender ID is not supported to the MTN and Sotelgui network in Guinea. Messages submitted with numeric would result in delivery failure. Send only with alphanumeric sender ID to this network."
+   },
+   {
+    "iso": "GN",
+    "column": "sms.numbers.long-code-international.best-practices",
+    "before": "Twilio suggests using a pre-registered Alphanumeric Sender ID in Guinea",
+    "after": "Twilio suggests using a pre-registered Alphanumeric Sender ID for MTN and Sotelgui network in Guinea"
+   },
+   {
+    "iso": "IN",
+    "column": "sms.general.two-way-sms-supported",
+    "before": "Yes",
+    "after": "No"
+   },
+   {
+    "iso": "IN",
+    "column": "sms.general.compliance-considerations",
+    "before": "Twilio offers SMS delivery to India through both International and Domestic gateways.\nInternational:\n• No DLT registration is required.\n• Messages are transmitted via mobile operators’ International Long Distance Operator (ILDO) connections.\n• Messages are sent using random ILDO-approved short codes in the format 5NNNN—5NNNNNNNN (e.g., 54321).\n• Messages from international customers bypass India’s Do-Not-Disturb (DND) database and are delivered without any time-of-day restrictions.\nDomestic:\n• Completion of company and Sender ID registration within the mobile operators’ DLT portal is necessary before submitting a registration request to Twilio.\n• Messages will be delivered with the customer’s DLT-registered Alphanumeric Sender ID.\n• Currently, Twilio only supports registration for DLT-registered Alphanumeric Sender IDs but is exploring adding support for promotional messages via DLT-approved 6-digit Sender ID in the near future.\nSending firearms, gambling, adult content, money/loan, political, religious, controlled substance, cannabis, and alcohol related content is strictly prohibited. Sending messages with shortened URL is not allowed.\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries.\n• Sending gambling related content is strictly prohibited.",
+    "after": "Twilio offers SMS delivery to India through both International and Domestic gateways.\nInternational:\n• No DLT registration is required.\n• Messages are transmitted via mobile operators’ International Long Distance Operator (ILDO) connections.\n• Messages are sent using random ILDO-approved short codes in the format 5NNNN—5NNNNNNNN (e.g., 54321).\n• Messages from international customers bypass India’s Do-Not-Disturb (DND) database and are delivered without any time-of-day restrictions.\nDomestic:\n• Completion of company and Sender ID registration within the mobile operators’ DLT portal is necessary before submitting a registration request to Twilio.\n• Messages will be delivered with the customer’s DLT-registered Alphanumeric Sender ID.\n• Currently, Twilio only supports registration for DLT-registered Alphanumeric Sender IDs but is exploring adding support for promotional messages via DLT-approved 6-digit Sender ID in the near future.\nVariable Tagging & Whitelisting (New)\nPer TRAI’s November 2025 directive, all SMS templates must now meet validation requirements:\n1. Mandatory Pre-tagging: Generic variables (e.g., {#var#}) are no longer permitted. When creating a new template or editing an existing one in your telecom operator's DLT portal, every variable field in an SMS template must be assigned a standardized tag (e.g., #numeric#, #url#, #cbn#) reflecting its exact content type and purpose.\nWhitelisted Content Only: Variable fields that direct customer action (URLs, app downloads, OTT links, callback numbers) will only be delivered if the destination is pre-whitelisted on the DLT platform.\n2. Automated Rejection: Any message containing data that does not match its pre-defined tag or purpose will be rejected by the carrier.Sending firearms, gambling, adult content, money/loan, political, religious, controlled substance, cannabis, and alcohol related content is strictly prohibited. Sending messages with shortened URL is not allowed.\nTwilio strongly encourages customers to review proposed use cases with qualified legal counsel to make sure that they comply with all applicable laws. The following are some general best practices:\n• Get opt-in consent from each end-user before sending any communication to them, particularly for marketing or other non-essential communications.\n• Only communicate during an end-user’s daytime hours unless it is urgent.\n• SMS campaigns should support HELP/STOP messages, and similar messages, in the end-user’s local language.\n• Do not contact end-users on do-not-call or do-not-disturb registries.\n• Sending gambling related content is strictly prohibited."
+   },
+   {
+    "iso": "IN",
+    "column": "sms.alpha.international-pre-registration.use-case-restrictions",
+    "before": "",
+    "after": "N/A"
+   },
+   {
+    "iso": "IN",
+    "column": "sms.alpha.international-pre-registration.best-practices",
+    "before": "",
+    "after": "N/A"
+   },
+   {
+    "iso": "IN",
+    "column": "sms.alpha.domestic-pre-registration.best-practices",
+    "before": "",
+    "after": "N/A"
+   },
+   {
+    "iso": "IN",
+    "column": "sms.alpha.dynamic.best-practices",
+    "before": "",
+    "after": "N/A"
+   },
+   {
+    "iso": "IN",
+    "column": "sms.numbers.short-code.twilio-supported",
+    "before": "Supported",
+    "after": "Not Supported"
+   },
+   {
+    "iso": "IN",
+    "column": "sms.numbers.short-code.sender-id-preserved",
+    "before": "Yes",
+    "after": "---"
+   },
+   {
+    "iso": "IN",
+    "column": "sms.numbers.short-code.provisioning-time",
+    "before": "4-6 weeks",
+    "after": "N/A"
+   },
+   {
+    "iso": "IN",
+    "column": "sms.numbers.short-code.ucs-2-support",
+    "before": "Supported",
+    "after": "N/A"
+   },
+   {
+    "iso": "MD",
+    "column": "sms.general.twilio-concatenated-message-support",
+    "before": "No",
+    "after": "Yes, exept for network IDC/Unite"
+   },
+   {
+    "iso": "OM",
+    "column": "sms.numbers.long-code-international.operator-network-capability",
+    "before": "Not Supported",
+    "after": "Supported"
+   },
+   {
+    "iso": "OM",
+    "column": "sms.numbers.long-code-international.sender-id-preserved",
+    "before": "No",
+    "after": "Yes"
+   },
+   {
+    "iso": "OM",
+    "column": "sms.numbers.long-code-international.use-case-restrictions",
+    "before": "Oman requires Sender ID pre-registration. Delivery via unregistered Sender IDs will be attempted on a best-effort basis but may not succeed.",
+    "after": "N/A"
+   },
+   {
+    "iso": "OM",
+    "column": "sms.numbers.long-code-international.best-practices",
+    "before": "Twilio Suggests using a pre-registered Sender ID to submit SMS messages in Oman",
+    "after": "N/A"
+   },
+   {
+    "iso": "SD",
+    "column": "sms.numbers.long-code-international.operator-network-capability",
+    "before": "Not Supported",
+    "after": "Supported"
+   },
+   {
+    "iso": "SD",
+    "column": "sms.numbers.long-code-international.sender-id-preserved",
+    "before": "No",
+    "after": "Yes"
+   },
+   {
+    "iso": "SD",
+    "column": "sms.numbers.long-code-international.use-case-restrictions",
+    "before": "Numeric International Sender ID is not supported by the MTN and Sudani One networks in Sudan. Messages submitted with a Numeric Sender ID will not be delivered. Prefer submitting messages only with a registered Alphanumeric Sender ID to this network.",
+    "after": "N/A"
+   },
+   {
+    "iso": "SD",
+    "column": "sms.numbers.long-code-international.best-practices",
+    "before": "Twilio suggests using a pre-registered Alphanumeric Sender ID in Sudan.",
+    "after": "N/A"
+   }
+  ]
+ },
+ {
   "date": "2026-12-07T19:49:44.844Z",
   "previous": "2026-11-30T19:27:04.896Z",
   "changes": [
